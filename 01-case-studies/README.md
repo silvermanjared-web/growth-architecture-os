@@ -1,24 +1,22 @@
-# Case Studies
+# Case studies
 
-These files show the operating pattern behind Jared's work.
+I look for the point where a customer’s experience and the team’s report tell different stories. My [recent B2B work](../00-positioning/proof-points.md) includes media planning, creative production, email, CRM integration, and measurement. [This fictional campaign](../02-growth-architecture/b2b-demand-generation.md) shows how they fit together.
 
-These are not exhaustive project archives. They are public-safe examples of how Jared diagnoses systems, sequences work, and turns growth problems into repeatable operating patterns.
+## Acquisition and measurement
 
-## Index
+- [WEX](wex-app-growth-rebuild.md). Which application event should guide spend?
+- [Stand Together](stand-together-ffia-measurement.md). What counts as a qualified engagement?
+- [OHDELA](ohdela-cro-roadmap.md). Which enrollment changes should we test first?
+- [Education media](education-performance-media-rebuild.md). Where does the acquisition process break down?
 
-| File | Focus |
-|---|---|
-| `ohdela-cro-roadmap.md` | Enrollment conversion roadmap and CRO operating model |
-| `pansophic-growth-system.md` | Multi-brand education growth system |
-| `pansophic-rapid-campaign-launch.md` | Rapid campaign launch and QA rhythm |
-| `np-digital-paid-media-reset.md` | Paid media division reset and operating discipline |
-| `wex-app-growth-rebuild.md` | App growth rebuild and full-funnel improvement |
-| `stand-together-ffia-measurement.md` | Engagement reporting and measurement model |
-| `global-enterprise-enablement.md` | Enterprise enablement and platform standards |
-| `samsung-audience-first-growth.md` | Audience-first strategy and media planning |
-| `sap-global-sem-playbooks.md` | Global SEM playbooks and regional enablement |
-| `ai-enabled-marketing-ops.md` | AI-enabled workflows for marketing operations |
+## Investment and leadership
 
-## Standard
+- [NP Digital](np-digital-paid-media-reset.md). How should a large paid media team share responsibility?
+- [Global programs](global-enterprise-enablement.md). What should regions measure consistently?
+- [Samsung](samsung-audience-first-growth.md). How does the audience shape the media plan?
+- [SAP](sap-global-sem-playbooks.md). What makes a global search plan work locally?
+- [Pansophic](pansophic-growth-system.md). How should a portfolio allocate its budget?
+- [Rapid campaign launch](pansophic-rapid-campaign-launch.md). Which checks matter under deadline?
+- [Marketing operations](ai-enabled-marketing-ops.md). Where can AI support a human review?
 
-Each case study should stay public-safe, specific, and source-aware.
+[Check the figures](../00-positioning/proof-points.md) · [Explore the portfolio](../README.md)

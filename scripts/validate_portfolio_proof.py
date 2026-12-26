@@ -15,6 +15,7 @@ REQUIRED = [
     "assets/portfolio-status-strip.svg",
     "data/capability-catalog.json",
     "RELEASE.md",
+    "_meta/content-map.json",
 ]
 
 missing = [path for path in REQUIRED if not (ROOT / path).exists()]
@@ -33,5 +34,23 @@ if len(names) != len(members):
 for member in members:
     if not member.get("capabilities"):
         raise SystemExit(f"member has no capabilities: {member['member']}")
+
+featured = json.loads((ROOT / "_meta/content-map.json").read_text())["featured"]
+for name in ("campaign", "renewal", "voice"):
+    if not (ROOT / featured[name]).is_file():
+        raise SystemExit(f"missing featured page: {name}")
+
+claims = ROOT / "00-positioning/claims"
+registry = json.loads((claims / "claims-registry.json").read_text())["claims"]
+by_id = {c["id"]: c for c in registry}
+aliases = json.loads((claims / "intent-aliases.json").read_text())
+routes = {r["route_id"]: r for r in map(json.loads, (claims / "semantic-routes.jsonl").read_text().splitlines())}
+for topic in ("media_buying", "creative", "crm_email", "measurement"):
+    route_id = "b2b_" + topic
+    claim = by_id["b2b." + topic]
+    if claim["metric"] is not None or claim["causal_state"] != "scope_only":
+        raise SystemExit(f"review the evidence before publishing outcomes for {topic}")
+    if not aliases.get(route_id) or claim["id"] not in routes[route_id]["primary_claim_ids"]:
+        raise SystemExit(f"missing evidence route for {topic}")
 
 print("portfolio proof layer validation passed")

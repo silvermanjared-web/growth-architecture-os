@@ -915,7 +915,94 @@
       "prohibited_inference": [
         "Do not imply every platform keystroke was personally executed or invent an audit frequency."
       ]
+    },
+    {
+      "id": "b2b.media_buying",
+      "company": "B2B growth",
+      "competencies": [
+        "media_planning",
+        "audience_sizing",
+        "forecasting",
+        "partner_negotiation"
+      ],
+      "canonical_public_wording": "I size audiences, forecast demand, plan and buy media, research publishers, and negotiate placement, reporting, and commercial terms.",
+      "metric": null,
+      "funnel_level": "operating_model",
+      "causal_state": "scope_only",
+      "confidence": "operator_confirmed",
+      "source_refs": [
+        "operator_confirmation:2026-12-26",
+        "https://www.jaredmediagroup.com/approach"
+      ],
+      "prohibited_inference": [
+        "A negotiation does not establish a signed agreement, savings, or an investment outcome."
+      ]
+    },
+    {
+      "id": "b2b.creative",
+      "company": "B2B growth",
+      "competencies": [
+        "creative_production",
+        "content_strategy",
+        "conversion_optimization"
+      ],
+      "canonical_public_wording": "I develop banner, audio, and video creative and plan how blogs, newsletters, podcasts, and landing pages support an offer.",
+      "metric": null,
+      "funnel_level": "operating_model",
+      "causal_state": "scope_only",
+      "confidence": "operator_confirmed",
+      "source_refs": [
+        "operator_confirmation:2026-12-26",
+        "https://www.jaredmediagroup.com/approach"
+      ],
+      "prohibited_inference": [
+        "Do not claim every asset aired or attribute a conversion lift to creative."
+      ]
+    },
+    {
+      "id": "b2b.crm_email",
+      "company": "B2B growth",
+      "competencies": [
+        "email_marketing",
+        "deliverability",
+        "crm_integration",
+        "sales_handoff"
+      ],
+      "canonical_public_wording": "I build segmented email series, review deliverability, and connect HubSpot workflows to Salesforce records and sales follow-up.",
+      "metric": null,
+      "funnel_level": "operating_model",
+      "causal_state": "scope_only",
+      "confidence": "operator_confirmed",
+      "source_refs": [
+        "operator_confirmation:2026-12-26",
+        "https://www.jaredmediagroup.com/approach"
+      ],
+      "prohibited_inference": [
+        "Do not infer an increase in delivery, meetings, pipeline, or revenue."
+      ]
+    },
+    {
+      "id": "b2b.measurement",
+      "company": "B2B growth",
+      "competencies": [
+        "consent_management",
+        "attribution",
+        "tagging",
+        "server_side_design"
+      ],
+      "canonical_public_wording": "I plan attribution, implement and check browser tagging, and map how consent choices should govern browser and proposed server-side events.",
+      "metric": null,
+      "funnel_level": "operating_model",
+      "causal_state": "scope_only",
+      "confidence": "operator_confirmed",
+      "source_refs": [
+        "operator_confirmation:2026-12-26",
+        "https://www.jaredmediagroup.com/approach"
+      ],
+      "prohibited_inference": [
+        "Do not infer a deployed server-side integration, legal certification, or measured incremental impact."
+      ]
     }
   ],
-  "reviewed_on": "2026-10-18"
+  "reviewed_on": "2026-12-26"
 }

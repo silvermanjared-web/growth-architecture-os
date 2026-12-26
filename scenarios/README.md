@@ -1,25 +1,11 @@
-# Try the System
+# Try a decision
 
-These synthetic scenarios demonstrate how the portfolio behaves as one operating system without requiring private data or a live production environment.
+These exercises use fictional details. They show how I think through a problem. They do not report client results.
 
-Each scenario has two layers:
+1. [Would you renew the media buy?](publisher-renewal.md) Compare the cost of an inquiry with the cost of an accepted opportunity.
+2. [Paid search costs rise](paid-search-cpa-spike.md). Check demand, conversion, and tracking.
+3. [Move the budget](budget-reallocation.md). Compare the economics across channels.
+4. [A measurement break](measurement-break.md). Find out where two reports diverged.
+5. [From context to execution](context-to-execution.md). Decide when an automation can act.
 
-1. **Jared's reasoning** — how I frame the decision.
-2. **System behavior** — how the federated public architecture supports that reasoning.
-
-The scenarios are intentionally realistic but fictional.
-
-## Scenarios
-
-1. [Paid Search CPA Spike](paid-search-cpa-spike.md) — separate media performance from funnel, measurement, and release effects.
-2. [Budget Reallocation](budget-reallocation.md) — move capital using downstream economics rather than channel preference.
-3. [Measurement Break](measurement-break.md) — refuse false optimization when signal integrity is compromised.
-4. [Context-to-Execution Failure](context-to-execution.md) — repair an AI/design workflow by fixing context and authority before adding more prompting.
-
-## What these prove
-
-The system is not a linear chain of automated decisions.
-
-It is a decision architecture:
-
-**context → diagnosis → method → evidence → bounded action → receipt → learning → better next brief.**
+[Return to Growth Architecture OS](../README.md)

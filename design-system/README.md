@@ -1,13 +1,5 @@
-# Design System
+# Portfolio styles
 
-This folder is intentionally lightweight.
+[CSS custom properties](tokens.css) for the [Jared Silverman palette and typography](../08-brand-and-voice/personal-brand-system.md). Use espresso text on parchment and parchment text on espresso. Reserve amber for dark backgrounds. Existing dark theme aliases remain available.
 
-It holds early visual direction and token work for future web or portfolio use. It is not meant to be a full production design system yet.
-
-## Current files
-
-- `tokens.css` — basic color, type, radius, and spacing tokens
-
-## Standard
-
-Keep this layer simple until the portfolio site or visual system needs more structure.
+GitHub renders Markdown in the reader’s theme. The covers carry the identity there. Keep instructions and figures in the document text.
