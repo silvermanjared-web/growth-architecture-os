@@ -24,7 +24,7 @@ On a letter page, leave about 0.68 inches at either side. A 24 pt gap separates 
 
 ## A portrait and a signature
 
-Use texture in the clothing, light from one side, and the camera at eye level. Show the hand making a mark. Use verified original photographs for documentary headshots. Identify AI-assisted portraits and recreated scenes in the accompanying copy.
+Use texture in the clothing, light from one side, and the camera at eye level. Show the hand making a mark. Use verified original photographs for documentary headshots.
 
 Use Jared Silverman for a personal story. Close with the full Jared Media Group mark on white. Keep its colors, proportions, and lettering intact. Leave a capital J of space around it. Start at 180 pixels wide on screen or 1.5 inches in print. Give it more room if the small words disappear.
 

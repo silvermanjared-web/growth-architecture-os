@@ -1,8 +1,8 @@
 # Marketing operations | What can a reviewer check?
 
-I use AI for recurring work in marketing. When I ask for a performance summary, the useful question is how quickly a colleague can check the recommendation against the source.
+I use AI to scale campaign monitoring and reporting. Before we apply a check to every account, I ask a colleague to trace one flagged change back to the source.
 
-I’ve built workflows for monitoring performance, drafting executive briefs, extracting case studies, checking copy, and turning repeated decisions into playbooks. I keep the decision with the person responsible for the work.
+I’ve built workflows that flag changes in performance and help reviewers check the figures in a weekly brief. The person responsible for the budget decides whether to act.
 
 ## A fictional Friday review
 

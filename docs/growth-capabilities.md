@@ -32,6 +32,6 @@ I’ve configured tagging, consent management, and server-to-server measurement.
 
 I bring product management and project management to marketing technology. I define the user need, prioritize the work, set acceptance criteria, coordinate dependencies, and test releases with engineering, sales, creative, and analytics. I’ve redesigned teams, coached directors and specialists, and brought media buying in-house.
 
-I use AI to support research, creative development, campaign checks, and reporting. I give leaders the business implication, what is still uncertain, and my recommendation. A person accountable for the budget decides whether to invest.
+I use AI to scale the checks we run across campaigns and flag changes for review. I give leaders the business implication, what is still uncertain, and my recommendation. A person accountable for the budget decides whether to invest.
 
 [Read the evidence](../00-positioning/proof-points.md) · [Use the launch brief](../05-templates/omnichannel-brief.md) · [Inspect the tools](capability-catalog.md)

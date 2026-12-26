@@ -22,6 +22,6 @@ When someone brings me two options, I’ll ask which one they’d choose, what i
 
 ## Keep what people use
 
-A launch checklist earns its place if it helps someone catch a mistake. An AI draft earns its place if the reviewer can verify it and use it. If the team keeps working around a step, I want to see what makes it awkward.
+A launch checklist earns its place if it helps someone catch a mistake. Before we scale a check across campaigns, I want to see a teammate run it on one account and explain what they found. If the team keeps working around a step, I want to see what makes it awkward.
 
 [See how we reviewed work at NP Digital](../01-case-studies/np-digital-paid-media-reset.md) · [How I make decisions](operating-style.md)

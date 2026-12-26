@@ -10,7 +10,7 @@ I plan the buy, develop the creative, and test the handoff to sales. The [campai
 - I configured marketing attribution, tagging, consent management, and server-to-server measurement. I check how privacy choices and conversion events move between systems.
 - My omnichannel planning covers paid search, paid social, display, print, out-of-home media, linear and streaming television, and audio.
 - I work on search engine optimization (SEO), answer engine optimization, and organic content strategy. I set up and consolidate social profiles, maintain content calendars, and establish business listings and review profiles.
-- I apply product and project management to marketing technology, coordinate work across teams, and use AI to support research, creative work, analysis, and quality checks.
+- I manage marketing technology projects across teams, set product requirements, and use AI to scale recurring campaign checks.
 
 [Explore these responsibilities](../docs/growth-capabilities.md) · [Trace one request](../07-data-dictionaries/lead-and-event-checks.md)
 

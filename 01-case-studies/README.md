@@ -17,6 +17,6 @@ I look for the point where a customer’s experience and the team’s report tel
 - [SAP](sap-global-sem-playbooks.md). What makes a global search plan work locally?
 - [Pansophic](pansophic-growth-system.md). Which assumptions in the forecast would change the buy?
 - [Rapid campaign launch](pansophic-rapid-campaign-launch.md). Which checks matter under deadline?
-- [Marketing operations](ai-enabled-marketing-ops.md). Where can AI support a human review?
+- [Marketing operations](ai-enabled-marketing-ops.md). Which campaign checks can we repeat at scale?
 
 [Check the figures](../00-positioning/proof-points.md) · [Explore the portfolio](../README.md)

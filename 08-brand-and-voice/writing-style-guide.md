@@ -34,7 +34,7 @@ Label a forecast or a fictional example when the reader first encounters it. For
 
 ## When someone else wrote the words
 
-Keep a quotation continuous. Credit the writer and use the organization for context. Leave paraphrases outside quotation marks. If an AI voice reads a written recommendation, label it on screen and in the accompanying copy.
+Keep a quotation continuous. Credit the writer and use the organization for context. Leave paraphrases outside quotation marks. For a narrated excerpt, credit the source as a written recommendation. Keep the author’s words distinct from the narrator’s reading.
 
 ## Before sending
 
