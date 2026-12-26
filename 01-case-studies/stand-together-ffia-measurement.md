@@ -1,32 +1,13 @@
-# Case Study: FFIA Measurement Model
+# Stand Together | What counts as engagement?
 
-## Context
+**Web-qualified engagements rose 86% year over year**, about three times the benchmark. I led a multimillion-dollar media portfolio and worked with creative, analytics, and leadership to agree on what qualified.
 
-A mission-driven organization needed stronger trust in paid media reporting and clearer links between creative, media, and quality engagement.
+## How we used the report
 
-## Challenge
+I developed a Fact-Finding, Insight, and Action framework. The team first established what changed. We then discussed what might explain it and chose an action that could test our interpretation. At the next review, we checked the result.
 
-Reporting was fragmented. Quality signals were not aligned clearly enough with business goals. Creative cycles needed a stronger connection to meaningful engagement.
+For example, if a creative change brings in more visitors, I want to see how many of those visits meet the agreed standard before expanding distribution.
 
-## Approach
+The reported increase measures web-qualified engagement. It does not establish a change in donations or revenue.
 
-Built a reporting model around four practical moves:
-
-- Fact finding
-- Insight development
-- Action planning
-- Operating follow-through
-
-The goal was to make performance conversations more useful: less reporting theater, more decision support.
-
-## Outcome
-
-The work delivered 86% year-over-year growth in web-qualified engagements while outperforming benchmarks by three times.
-
-## Jared's role
-
-Authored the measurement model, led media and measurement strategy, and aligned creative and analytics work around a clearer performance standard.
-
-## Reusable lesson
-
-Trust improves when reporting moves from channel recap to decision logic.
+[Review the evidence](../00-positioning/proof-points.md) · [Explore other cases](README.md)

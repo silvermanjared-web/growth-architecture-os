@@ -25,5 +25,10 @@
     "semantic_policy": "00-positioning/claims/semantic-governance.md",
     "routes": "00-positioning/claims/semantic-routes.jsonl",
     "aliases": "00-positioning/claims/intent-aliases.json"
+  },
+  "featured": {
+    "campaign": "02-growth-architecture/b2b-demand-generation.md",
+    "renewal": "scenarios/publisher-renewal.md",
+    "voice": "08-brand-and-voice/README.md"
   }
 }

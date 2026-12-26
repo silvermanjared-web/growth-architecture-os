@@ -1,7 +1,3 @@
-# Proof Points
+# Results and responsibilities
 
-The canonical claim bank for this repository lives here:
-
-[`00-positioning/proof-points.md`](00-positioning/proof-points.md)
-
-Use that file to check public-facing claims, metric language, and source-sensitive wording.
+[Read the evidence](00-positioning/proof-points.md) for the figures, scope, and context. [Explore the cases](01-case-studies/) for the work behind the numbers.

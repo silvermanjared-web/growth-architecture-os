@@ -1,6 +1,17 @@
-# Portfolio Capability Catalog
+# Capabilities
 
-The catalog describes what the public system can demonstrate today. It is a portfolio inventory, not a claim that every capability runs inside one monolithic application.
+## B2B marketing work
+
+These are responsibilities I take on with a team. The [campaign walkthrough](../02-growth-architecture/b2b-demand-generation.md) illustrates them. The software inventory below lists separate tools.
+
+| Area | What I work on |
+| --- | --- |
+| Investment | Forecasts, audience sizing, media planning, buying, publisher research, and negotiation |
+| Creative and conversion | Banners, audio, video, landing pages, conversion tests, podcasts, blog posts, and newsletters |
+| Marketing operations | HubSpot and Salesforce integration, lead routing, segmentation, email series, and deliverability |
+| Measurement | Consent management, tagging, server-side event design, attribution, sales qualification, and reporting |
+
+[See how I make the renewal decision](../scenarios/publisher-renewal.md)
 
 ## Growth architecture
 

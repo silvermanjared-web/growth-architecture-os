@@ -21,5 +21,9 @@
   "ai_and_automation": ["AI", "automation", "AI governance", "AI-enabled workflows"],
   "agency_selection_governance": ["agency RFP", "select an agency", "replace an agency", "agency evaluation", "agency relationship management", "agency coaching"],
   "inhouse_capability_build": ["build in-house team", "in-housing", "develop direct report", "media literacy", "capability building", "team from scratch"],
-  "forecasting_governance": ["forecasting", "forecast process", "multi-factor forecast", "planning assumptions", "MMM inputs", "CapEd planning"]
+  "forecasting_governance": ["forecasting", "forecast process", "multi-factor forecast", "planning assumptions", "MMM inputs", "CapEd planning"],
+  "b2b_media_buying": ["audience sizing", "media buying", "publisher negotiation", "partner research", "B2B media forecasting"],
+  "b2b_creative": ["banner creative", "audio ads", "video production", "podcasts", "newsletters", "blog planning"],
+  "b2b_crm_email": ["HubSpot", "Salesforce integration", "email series", "deliverability", "CRM routing", "lead handoff"],
+  "b2b_measurement": ["consent management", "marketing attribution", "browser tagging", "server-side measurement", "privacy choices"]
 }
