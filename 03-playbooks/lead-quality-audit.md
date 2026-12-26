@@ -1,91 +1,34 @@
-# Lead Quality Audit Playbook
+# Lead volume is up. Who did sales reach?
 
-## Purpose
+Start with one inquiry. Find the ad or offer, the response, the record sales received, and the first attempt to follow up. Then check how often that pattern occurs across the source.
 
-Use this when reported lead volume improves but the business outcome does not.
+## Compare groups on equal terms
 
-The goal is to understand whether the system is creating qualified demand or simply creating more records.
+Agree on what counts as a unique lead, a successful contact, a qualified lead, an application or opportunity, and a final enrollment or sale. Give each group the same number of days to progress.
 
-## Questions to answer
+Fill one row per source, offer, and time period. Use unique people for a person-based funnel. If one person can create several legitimate opportunities, report the opportunity count separately.
 
-- Which sources produce leads that progress?
-- Which sources create volume without movement?
-- Which records are missing source detail?
-- Which forms, calls, or paths produce stronger downstream outcomes?
-- Which conversion is the platform optimizing toward?
-- Which records should be excluded from optimization?
+| Source and dates | Spend | Valid leads | Reached | Qualified | Applied or accepted | Enrolled or won |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Source A] | | | | | | |
+| [Source B] | | | | | | |
 
-## Audit structure
+Divide each stage’s count of unique people by valid leads to compare the share reaching that stage. To locate a drop between consecutive stages, compare people who completed both steps with those who completed the earlier step. Use acquisition spend for that group of leads when calculating cost per lead and cost per outcome. Mark a zero denominator as unavailable.
 
-### 1. Define the funnel
+## Find the break
 
-Create consistent definitions for:
+| What you see | What to check before changing the buy |
+| --- | --- |
+| Platform leads exceed sales records | Remove tests and duplicates. Check campaign codes, imports, missing source fields, and event IDs. |
+| Sales can’t reach people | Compare owner assignment, elapsed time to first contact, phone numbers, and calls missing an outcome. |
+| People answer but don’t qualify | Check the promise in the ad against the form. Compare eligibility, product, grade, and market fields. |
+| Qualified leads stall | Check application steps and the time to close. Ask whether the person requested follow-up and whether the team delivered it. |
+| A cheap source keeps winning budget | Check which event the platform counts. Identify invalid records and the quality measure the buyer can use. |
 
-- Lead
-- Qualified lead
-- Connected lead
-- Application or opportunity
-- Enrollment, sale, or final outcome
+## Decide what changes
 
-### 2. Pull source-level movement
+Record the size of the discrepancy, the likely cause, and the owner of the fix. Options include correcting routing, capturing a missing field, removing an unnecessary form step, improving follow-up, changing the event used for bidding, or shifting investment.
 
-Review each source by:
+Send the budget owner your recommendation with the comparison table, an issue log, a date to recheck the affected records, and the outcome that would change your mind.
 
-- Volume
-- Cost
-- Connect rate
-- Qualification rate
-- Progression rate
-- Final outcome rate
-
-### 3. Identify record-quality issues
-
-Look for:
-
-- Missing source
-- Missing campaign
-- Duplicate records
-- Conflicting form values
-- Inconsistent grade, product, market, or segment fields
-- Call records without outcome labels
-
-### 4. Separate acquisition issue from process issue
-
-Not every weak lead is a media problem.
-
-It may be:
-
-- A handoff issue
-- A routing issue
-- A follow-up timing issue
-- A form-quality issue
-- A message mismatch
-- A source-quality issue
-
-### 5. Recommend action
-
-Possible actions:
-
-- Shift investment
-- Exclude low-quality signals
-- Improve routing
-- Add required fields
-- Remove unnecessary friction
-- Improve source capture
-- Adjust optimization event
-- Add nurture for slower-converting leads
-
-## Output
-
-A useful audit should produce:
-
-- Source-quality table
-- Record-quality issue log
-- Recommended investment changes
-- Measurement cleanup list
-- Follow-up workflow improvements
-- Executive summary
-
-## Standard
-
-Do not call a lead source efficient until it shows downstream quality.
+[Trace the event](../07-data-dictionaries/lead-and-event-checks.md) · [Try a renewal decision](../scenarios/publisher-renewal.md) · [Write the note](../05-templates/decision-memo-template.md)

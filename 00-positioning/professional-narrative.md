@@ -1,15 +1,21 @@
 # The work was always the system.
 
-I started in paid search. It taught me to ask what someone was trying to do when they typed a few words into a box. I still ask that question when I’m looking at a budget or a sales report.
+I started in paid search. A few words in a search box told me somebody wanted something. The interesting part was working out what they were trying to do.
 
-At Essence, I led teams of 30+ on $100M+ programs. A test in one market had to mean something to the people making the next decision in another. We built shared planning and measurement standards across 21 platforms.
+I still ask that question when someone shows me a budget or a sales report.
 
-At NP Digital, I changed how our largest paid media division assigned responsibility and reviewed work. At WEX, that same attention to detail meant looking past a form submission to an approved application.
+## What the next question changes
+
+At Essence Global, I led global media programs of $100 million or more and teams of 30 or more. A test in one market had to mean something to the person making the next decision in another. We built shared planning and measurement standards [across 21 platforms](../01-case-studies/global-enterprise-enablement.md).
+
+At NP Digital, I changed how our largest paid media division assigned responsibility and reviewed work. For [WEX](../01-case-studies/wex-app-growth-rebuild.md), we wanted to know how many submitted applications got approved. At [Stand Together](../01-case-studies/stand-together-ffia-measurement.md), the question was what people did once they got to the site.
 
 ## Where that leads today
 
-I negotiate media placements and develop the creative. I’ve written the guidelines behind a campaign and configured HubSpot, Salesforce sync, attribution, consent management, and server-to-server measurement. I can trace a buyer’s request from the ad to a sales task and tell the team when the evidence is too thin to justify another buy. [Here’s how the work fits together](../docs/growth-capabilities.md).
+I negotiate media placements and develop creative. I’ve written the [guidelines](../08-brand-and-voice/) behind a campaign and configured HubSpot, its Salesforce sync, attribution, consent management, and server-to-server measurement.
 
-The leadership work is deciding who needs to be in that conversation, which facts would change the decision, and what the team can handle on its own next time.
+When a publisher asks for another quarter, I can follow a request from the ad to the person who got the sales task. I want to know where the buyer stopped, what the team learned, and whether another buy would make sense.
 
-[Follow the work](../02-growth-architecture/b2b-demand-generation.md) · [See the results](proof-points.md)
+The most useful part of my job is helping the team make that call the next time I’m out of the room.
+
+[See what I build](../docs/growth-capabilities.md) · [Trace a campaign](../02-growth-architecture/b2b-demand-generation.md) · [Check the results](proof-points.md)

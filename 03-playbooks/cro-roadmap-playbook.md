@@ -1,114 +1,28 @@
-# CRO Roadmap Playbook
+# Which conversion test should go first?
 
-## Core idea
+Suppose a parent arrives ready to apply. The school asks them to set up an account, but the team can’t see what happens next. Would you redesign the application or measure the missing step first?
 
-Do not start with tests. Start with the conversion system.
+I’d start by measuring how many families reach the application. That gives the team a way to judge the redesign. [The OHDELA roadmap](../01-case-studies/ohdela-cro-roadmap.md) shows how I’d sequence the work.
 
-A strong CRO roadmap explains where intent exists, where friction blocks action, where proof is missing, what measurement is required, who owns the work, and how the sequence creates learning.
+## Walk the path
 
-## Roadmap structure
+Compare paid, organic, direct, referral, and returning visitors. Look for competing calls to action, missing reassurance, repeated fields, and points where someone has to commit before they understand the next step. Check the portal and sales records alongside the website.
 
-### 1. Situation
+## Put the tests in order
 
-What is the current system doing?
+| Order | What has to be true | Example |
+| --- | --- | --- |
+| 1 | The team can measure each step consistently. | Reconcile form, portal, and customer records. |
+| 2 | Visitors can find the answer they need when they need it. | Bring a credential out of a PDF and place it beside the application. |
+| 3 | The team can isolate the effect of a structural change. | Compare asking for an account before and after the application. |
+| 4 | Results justify wider use. | Repeat the approach in a second market and review follow-up with eligible visitors. |
 
-Questions:
+Give each entry an identifier, location, expected benefit, effort estimate, dependencies, timing, primary measure, and a result that would stop the test. Record who approves it, who builds it, and who checks the outcome. Agree on where the sponsor, agency, media, content, creative, engineering, experimentation, and analytics teams need to contribute.
 
-- Which pages or paths receive the highest-intent traffic?
-- Which paths are paid, organic, direct, referral, or returning?
-- Where do users encounter friction?
-- Are different paths asking for different levels of commitment?
-- Are the strongest proof points visible near the decision?
+## Pick the decision measure
 
-### 2. Diagnosis
+An enrollment test needs a cost per enrolled student. To explain a change, check form starts, completions, successful contacts, application starts, submissions, and enrollment. Watch lead quality, page performance, and organic visibility while the test runs.
 
-What is actually broken?
+Before the review ends, name the smallest useful change the team can ship this week and the date someone will inspect the result.
 
-Common findings:
-
-- High-intent visitors get high-friction paths
-- Proof is buried in PDFs, FAQs, or deep pages
-- CTAs compete with each other
-- Forms split data into inconsistent structures
-- Tracking cannot see the full funnel
-- Portal or CRM steps are invisible to marketing
-
-### 3. Thesis
-
-What principle should guide the roadmap?
-
-Example:
-
-`Optimize enrollments, not form fills.`
-
-A cheaper lead that never reaches the business outcome is not cheaper.
-
-### 4. Prioritized queue
-
-Each test or workstream should include:
-
-- ID
-- Name
-- Location
-- Impact
-- Effort
-- Phase
-- Dependency
-- Primary metric
-- Guardrail
-
-### 5. Phasing
-
-Sequence by dependency:
-
-- Phase 0: instrumentation and taxonomy
-- Phase 1: credibility and reassurance
-- Phase 2: structural friction reduction
-- Phase 3: nurture, retargeting, and scale
-
-### 6. Ownership
-
-Use a RACI so the roadmap does not become a suggestion list.
-
-Roles often include:
-
-- Executive sponsor
-- Performance media
-- CRO agency
-- Experimentation operations
-- Content
-- Creative
-- Development
-- Analytics
-
-### 7. Scorecard
-
-Use the business outcome as the primary metric.
-
-Supporting metrics may include:
-
-- Form start
-- Form completion
-- Connect rate
-- Application start
-- Application submit
-- Enrollment or sale
-- Drop-off by step
-- Quality rate
-
-## Monday actions
-
-Every roadmap should end with what can ship this week.
-
-Examples:
-
-- Remove stale modal
-- Fix confusing CTA
-- Add proof near form
-- Stand up missing tracking
-- Agree unified taxonomy
-- Walk the full enrollment or sales path
-
-## Standard
-
-The roadmap should make the next decision obvious.
+[Build the roadmap](../05-templates/cro-roadmap-template.md) · [Check lead quality](lead-quality-audit.md)

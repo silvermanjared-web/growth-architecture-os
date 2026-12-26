@@ -1,47 +1,30 @@
-# Decision Memo Template
+# What changes on Monday?
 
-## Decision needed
+Use this note when a decision needs an owner and a deadline. Put the recommendation in the subject line. Keep the comparison close enough for someone to challenge it.
 
-State the decision in one sentence.
+## A fictional Friday media review
 
-## Recommendation
+**Hold the increase until Monday.**
 
-Name the recommended path and why it is the best tradeoff.
+Applications are up. The last two days of approvals are missing from the report.
 
-## Context
+I’d keep search at its current budget through the weekend. Waiting could cost us a few good applications. Increasing spend now could reward traffic that never converts.
 
-Include only the background that affects the decision.
+I’ll compare the application and approval records with Analytics by 10 a.m. Monday. If the cost per approval still meets our target, I’ll bring the increase back for a decision.
 
-## Options
+## Write your own
 
-### Option A
+**[Action] by [date].** [Name or role] can approve this change.
 
-What it means:
+[What changed? Give the measure, comparison period, and source. State the one uncertainty that affects the choice.]
 
-Upside:
+| Choice | Expected benefit | Cost and time | Risk | How easily can we reverse it? |
+| --- | --- | --- | --- | --- |
+| [Recommended action] | | | | |
+| [Alternative, including waiting] | | | | |
 
-Risk:
+I recommend [action] because [reason]. I’d change my mind if [observable result].
 
-When to choose it:
+[Owner] will [check or action] by [time and date]. [Decision maker] will use the result to [next decision].
 
-### Option B
-
-What it means:
-
-Upside:
-
-Risk:
-
-When to choose it:
-
-## Tradeoffs
-
-Compare business impact, speed, effort, risk, and reversibility.
-
-## Next step
-
-Name the owner, action, and date.
-
-## Standard
-
-A decision memo should make the choice easier, not make the situation sound more complex than it is.
+[Try the publisher example](../scenarios/publisher-renewal.md) · [Editorial guidelines](../08-brand-and-voice/writing-style-guide.md)

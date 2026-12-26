@@ -1,25 +1,18 @@
-# Case Study: Rapid Campaign Launch System
+# Pansophic Learning | What can’t we skip before launch?
 
-## Context
+The enrollment window set our deadline. As the agency lead at NP Digital, I led the restructuring of **60 or more campaigns in under four weeks** for Pansophic Learning.
 
-A multi-brand education environment needed fast campaign restructuring across state-level programs during a seasonal enrollment window. This work ran April–June 2025, while Jared led the Pansophic Learning account as agency lead at NP Digital. Pansophic then recruited him in-house as Senior Director, Performance Media & CRO (July 2025 – September 2026).
+This was an agency assignment between April and June 2025. Pansophic then recruited me as Senior Director, Performance Media & CRO, a role I held from July 2025 through September 2026.
 
-## Challenge
+## The launch review
 
-The work required speed without losing QA, pacing discipline, or cross-team visibility.
+I led launch planning and built the checks with media, analytics, and the teams responsible for each market. We organized the campaigns by market, audience, and channel. That gave us a way to review changes to creative, budget pacing, and launch tests across state programs.
 
-## Approach
+Here’s the short version I’d use again.
 
-Built a scalable launch workflow across campaign build, QA, pacing, creative refresh, and go-to-market testing.
+- Can the person checking the campaign identify the school, audience, and intended response?
+- Does the creative match the destination and its offer?
+- How quickly can the budget run out? Who can intervene?
+- Which test result would change the next release?
 
-## Outcome
-
-Restructured 60+ campaigns in under four weeks during a high-pressure enrollment period, restoring clearer market, audience, and channel architecture while improving visibility into pacing and execution risk.
-
-## Jared's role
-
-As agency lead at NP Digital, led launch strategy, built QA systems, and collaborated across analytics, media, and stakeholder groups to hit aggressive timing.
-
-## Reusable lesson
-
-Speed only works when the operating system is clear. The faster the launch, the more important the QA and pacing model become.
+The campaign count describes how much work we completed in the enrollment window. [The in-house portfolio case](pansophic-growth-system.md) covers the later investment decisions and enrollment trend.

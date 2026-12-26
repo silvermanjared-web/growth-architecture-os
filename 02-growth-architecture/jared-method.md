@@ -1,37 +1,27 @@
-# The JARED Method
+# The JARED method
 
-A simple operating framework for growth environments that need clarity, momentum, and systems that last.
+Suppose a publisher doubles the number of inquiries, but sales holds just as many conversations as before. What would you check before buying another month?
 
-## J: Just Listen
+Here’s how I’d work through that fictional example with the team.
 
-Every strong engagement starts by understanding the system.
+## J · Just listen
 
-The work is to ask better questions, audit the current state, and identify what is working before prescribing fixes.
+Ask the buyer what changed in the placement. Ask the person taking the calls what they heard. Find one request both teams recognize and follow it through the system. Preserve the parts that work.
 
-## A: Align and Assess
+## A · Align and assess
 
-Map the disconnects.
+Agree on the decision, who can make it, and which count matters. Compare response dates, assignments, and outcomes. A longer wait for a callback could explain some of the difference.
 
-This includes goals, metrics, ownership, decision rights, reporting, team structure, and partner accountability.
+## R · Rebuild the foundation
 
-## R: Rebuild the Foundation
+Pick the smallest repair with a useful payoff. If a form lost its campaign code, restore it and check the next eligible response before changing the offer or the media plan.
 
-Fix the layer underneath performance.
+## E · Elevate beyond the role
 
-That may mean team structure, creative gaps, media mix, measurement clarity, QA routines, or reporting standards.
+Give sales, operations, and the media buyer the same example. Ask each to explain the choice they would make, the cost of waiting, and what evidence would change their mind. Take the recommendation to the person who can approve it.
 
-## E: Elevate Beyond the Role
+## D · Drive sustainable growth
 
-The work is not just execution.
+Set a date to compare groups with the same amount of follow-up time. Leave the team a definition, a check it can repeat, and a reason to stop or invest more.
 
-A strong operator raises the quality of leadership conversations, cross-team collaboration, and the standard for what the system can become.
-
-## D: Drive Sustainable Growth
-
-Not growth at all costs. Growth that lasts.
-
-The goal is to leave teams stronger than they were found: with playbooks, clarity, confidence, and operating rhythm.
-
-## Why it matters
-
-The method works because it starts with reality, moves through alignment, fixes the foundation, raises the operating standard, and then scales what can be repeated.
+[Follow one inquiry](../07-data-dictionaries/lead-and-event-checks.md) · [Work through a renewal](../scenarios/publisher-renewal.md) · [See the first 90 days](../03-playbooks/first-90-days.md)
