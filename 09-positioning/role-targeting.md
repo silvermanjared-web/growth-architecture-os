@@ -1,5 +1,9 @@
 # Role Targeting
 
+## Integrated growth leadership
+
+[Recent work](../docs/growth-capabilities.md) connects market sizing and negotiation with brand, creative, media, marketing technology, and analytics. Jared configured HubSpot, the Salesforce sync, marketing attribution, consent management, tagging, and server-to-server measurement. Use the [handoff example](../07-data-dictionaries/lead-and-event-checks.md) to explain the method. Keep results tied to their [original cases](../00-positioning/proof-points.md).
+
 This portfolio is built to demonstrate senior growth leadership: the ability to connect investment, acquisition, conversion, measurement, partners, teams, technology, and executive decisions into one scalable operating system.
 
 ## Primary role families

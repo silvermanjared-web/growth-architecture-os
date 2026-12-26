@@ -2,14 +2,17 @@
 
 ## B2B marketing work
 
-These are responsibilities I take on with a team. The [campaign walkthrough](../02-growth-architecture/b2b-demand-generation.md) illustrates them. The software inventory below lists separate tools.
+My [full scope](growth-capabilities.md) covers media, web, creative, and marketing technology, including the configuration I handle directly. The [campaign walkthrough](../02-growth-architecture/b2b-demand-generation.md) illustrates them. The software inventory below lists separate tools.
 
 | Area | What I work on |
 | --- | --- |
 | Investment | Forecasts, audience sizing, media planning, buying, publisher research, and negotiation |
 | Creative and conversion | Banners, audio, video, landing pages, conversion tests, podcasts, blog posts, and newsletters |
 | Marketing operations | HubSpot and Salesforce integration, lead routing, segmentation, email series, and deliverability |
-| Measurement | Consent management, tagging, server-side event design, attribution, sales qualification, and reporting |
+| Measurement | Consent management, tagging, server-to-server measurement setup, attribution, sales qualification, and reporting |
+| Organic discovery | SEO, AEO, organic social, business profiles, and review sites |
+| Media mix | Geographic research, paid search and social, display, print, outdoor, linear and streaming TV, and audio |
+| Delivery | Product and project management, team design, AI-assisted research, analytics, and quality checks |
 
 [See how I make the renewal decision](../scenarios/publisher-renewal.md)
 

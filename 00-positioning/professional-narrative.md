@@ -8,7 +8,7 @@ At NP Digital, I changed how our largest paid media division assigned responsibi
 
 ## Where that leads today
 
-I can negotiate a podcast placement and work through the script. I can test the landing page, trace the request through HubSpot and Salesforce, and check whether the right person gets the follow-up. I can also tell the team when the evidence is too thin to justify another buy.
+I negotiate media placements and develop the creative. I’ve written the guidelines behind a campaign and configured HubSpot, Salesforce sync, attribution, consent management, and server-to-server measurement. I can trace a buyer’s request from the ad to a sales task and tell the team when the evidence is too thin to justify another buy. [Here’s how the work fits together](../docs/growth-capabilities.md).
 
 The leadership work is deciding who needs to be in that conversation, which facts would change the decision, and what the team can handle on its own next time.
 

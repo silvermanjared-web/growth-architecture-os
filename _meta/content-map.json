@@ -29,6 +29,9 @@
   "featured": {
     "campaign": "02-growth-architecture/b2b-demand-generation.md",
     "renewal": "scenarios/publisher-renewal.md",
-    "voice": "08-brand-and-voice/README.md"
+    "voice": "08-brand-and-voice/README.md",
+    "scope": "docs/growth-capabilities.md",
+    "event_checks": "07-data-dictionaries/lead-and-event-checks.md",
+    "brief": "05-templates/omnichannel-brief.md"
   }
 }

@@ -1,5 +1,9 @@
 # Source Index
 
+## Recent work
+
+Jared confirmed the [B2B and omnichannel responsibilities](../docs/growth-capabilities.md) on December 26, 2026. The seven B2B entries in the [registry](../00-positioning/claims/claims-registry.json) establish scope only. The October résumé remains the historical reference. The fictional publisher comparison supplies no career metrics.
+
 ## Primary source types
 
 - Resume

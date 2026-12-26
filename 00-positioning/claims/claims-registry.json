@@ -923,19 +923,21 @@
         "media_planning",
         "audience_sizing",
         "forecasting",
-        "partner_negotiation"
+        "partner_negotiation",
+        "geographic_analysis",
+        "media_buying"
       ],
-      "canonical_public_wording": "I size audiences, forecast demand, plan and buy media, research publishers, and negotiate placement, reporting, and commercial terms.",
+      "canonical_public_wording": "I research audiences by role and geography, size markets, forecast demand, plan and buy media, evaluate partners, and negotiate rates, placements, and reporting.",
       "metric": null,
       "funnel_level": "operating_model",
       "causal_state": "scope_only",
       "confidence": "operator_confirmed",
       "source_refs": [
         "operator_confirmation:2026-12-26",
-        "https://www.jaredmediagroup.com/approach"
+        "docs/growth-capabilities.md"
       ],
       "prohibited_inference": [
-        "A negotiation does not establish a signed agreement, savings, or an investment outcome."
+        "A negotiation does not establish signed terms, savings, or a budget release."
       ]
     },
     {
@@ -944,41 +946,46 @@
       "competencies": [
         "creative_production",
         "content_strategy",
-        "conversion_optimization"
+        "conversion_optimization",
+        "editorial_guidelines",
+        "brand_guidelines"
       ],
-      "canonical_public_wording": "I develop banner, audio, and video creative and plan how blogs, newsletters, podcasts, and landing pages support an offer.",
+      "canonical_public_wording": "I write brand and editorial guidelines, develop banner, audio, and video ads, and connect blogs, podcasts, and newsletters to web content and landing page tests.",
       "metric": null,
       "funnel_level": "operating_model",
       "causal_state": "scope_only",
       "confidence": "operator_confirmed",
       "source_refs": [
         "operator_confirmation:2026-12-26",
-        "https://www.jaredmediagroup.com/approach"
+        "docs/growth-capabilities.md"
       ],
       "prohibited_inference": [
-        "Do not claim every asset aired or attribute a conversion lift to creative."
+        "Do not imply every creative asset aired or that a test improved conversion."
       ]
     },
     {
       "id": "b2b.crm_email",
       "company": "B2B growth",
       "competencies": [
+        "hubspot_crm",
+        "salesforce_sync",
         "email_marketing",
         "deliverability",
         "crm_integration",
-        "sales_handoff"
+        "sales_handoff",
+        "marketing_automation"
       ],
-      "canonical_public_wording": "I build segmented email series, review deliverability, and connect HubSpot workflows to Salesforce records and sales follow-up.",
+      "canonical_public_wording": "I configured HubSpot CRM, its Salesforce sync, and marketing automation. I build segmented email series, check deliverability, and test lead routing and sales follow-up.",
       "metric": null,
       "funnel_level": "operating_model",
       "causal_state": "scope_only",
       "confidence": "operator_confirmed",
       "source_refs": [
         "operator_confirmation:2026-12-26",
-        "https://www.jaredmediagroup.com/approach"
+        "docs/growth-capabilities.md"
       ],
       "prohibited_inference": [
-        "Do not infer an increase in delivery, meetings, pipeline, or revenue."
+        "Configuration alone does not establish successful delivery to every recipient, a lift in pipeline, or ownership of the full Salesforce instance."
       ]
     },
     {
@@ -988,19 +995,96 @@
         "consent_management",
         "attribution",
         "tagging",
-        "server_side_design"
+        "server_to_server_measurement",
+        "privacy",
+        "analytics"
       ],
-      "canonical_public_wording": "I plan attribution, implement and check browser tagging, and map how consent choices should govern browser and proposed server-side events.",
+      "canonical_public_wording": "I configured marketing attribution, tagging, consent management, and server-to-server measurement. I check how privacy choices and conversion events move between systems.",
       "metric": null,
       "funnel_level": "operating_model",
       "causal_state": "scope_only",
       "confidence": "operator_confirmed",
       "source_refs": [
         "operator_confirmation:2026-12-26",
-        "https://www.jaredmediagroup.com/approach"
+        "docs/growth-capabilities.md"
       ],
       "prohibited_inference": [
-        "Do not infer a deployed server-side integration, legal certification, or measured incremental impact."
+        "Configuration does not establish universal deployment, verified event delivery to every destination, legal compliance, or causal lift."
+      ]
+    },
+    {
+      "id": "b2b.omnichannel",
+      "company": "B2B growth",
+      "competencies": [
+        "omnichannel_strategy",
+        "paid_search",
+        "paid_social",
+        "display",
+        "print",
+        "out_of_home",
+        "television",
+        "streaming",
+        "audio"
+      ],
+      "canonical_public_wording": "My omnichannel planning covers paid search, paid social, display, print, out-of-home media, linear and streaming television, and audio.",
+      "metric": null,
+      "funnel_level": "operating_model",
+      "causal_state": "scope_only",
+      "confidence": "operator_confirmed",
+      "source_refs": [
+        "operator_confirmation:2026-12-26",
+        "docs/growth-capabilities.md"
+      ],
+      "prohibited_inference": [
+        "Do not infer a live buy, personally executed transaction, or measured outcome for every medium."
+      ]
+    },
+    {
+      "id": "b2b.discovery",
+      "company": "B2B growth",
+      "competencies": [
+        "seo",
+        "aeo",
+        "organic_social",
+        "content_strategy",
+        "business_profiles",
+        "reviews"
+      ],
+      "canonical_public_wording": "I work on SEO, answer engine optimization, and organic content strategy. I set up and consolidate social profiles, maintain content calendars, and establish business listings and review profiles.",
+      "metric": null,
+      "funnel_level": "operating_model",
+      "causal_state": "scope_only",
+      "confidence": "operator_confirmed",
+      "source_refs": [
+        "operator_confirmation:2026-12-26",
+        "docs/growth-capabilities.md"
+      ],
+      "prohibited_inference": [
+        "Do not infer changes to rankings, citations, review volume, or ratings."
+      ]
+    },
+    {
+      "id": "b2b.delivery",
+      "company": "B2B growth",
+      "competencies": [
+        "product_management",
+        "project_management",
+        "organizational_design",
+        "cross_functional_leadership",
+        "marketing_analytics",
+        "ai_enabled_marketing"
+      ],
+      "canonical_public_wording": "I apply product and project management to marketing technology, coordinate work across teams, and use AI to support research, creative work, analysis, and quality checks.",
+      "metric": null,
+      "funnel_level": "operating_model",
+      "causal_state": "scope_only",
+      "confidence": "operator_confirmed",
+      "source_refs": [
+        "operator_confirmation:2026-12-26",
+        "docs/growth-capabilities.md"
+      ],
+      "prohibited_inference": [
+        "Do not infer a formal product executive title, autonomous budget authority, or quantified productivity gains."
       ]
     }
   ],

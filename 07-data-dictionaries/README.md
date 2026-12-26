@@ -1,13 +1,5 @@
-# Data Dictionaries
+# What counts?
 
-This folder defines the shared language used across the Growth Architecture OS.
+[Follow one request](lead-and-event-checks.md) through campaign tracking, consent, email, and sales. The example separates contacts, requests, events, tasks, and opportunities.
 
-## Files
-
-- `kpi-dictionary.md`
-- `funnel-definitions.md`
-- `taxonomy-and-reporting-standards.md`
-
-## Purpose
-
-Shared language reduces ambiguity and makes growth conversations easier to act on.
+[Metric definitions](kpi-dictionary.md) · [Funnel stages](funnel-definitions.md) · [Naming and reporting](taxonomy-and-reporting-standards.md)
