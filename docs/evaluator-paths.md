@@ -1,5 +1,9 @@
 # Choose a question
 
+## What did Jared configure directly?
+
+[Review the responsibilities](growth-capabilities.md) and [the CRM checks](../07-data-dictionaries/lead-and-event-checks.md). The distinction between setup, a passed test, and a business outcome matters.
+
 ## Can the team justify its next investment?
 
 Read the [publisher example](../scenarios/publisher-renewal.md), test the close-rate assumption, then compare the logic with a [real portfolio allocation](../01-case-studies/pansophic-growth-system.md).

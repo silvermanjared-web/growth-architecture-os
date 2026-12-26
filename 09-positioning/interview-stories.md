@@ -1,5 +1,9 @@
 # Interview Story Map
 
+## Integrated growth leadership
+
+[Recent work](../docs/growth-capabilities.md) connects market sizing and negotiation with brand, creative, media, marketing technology, and analytics. Jared configured HubSpot, the Salesforce sync, marketing attribution, consent management, tagging, and server-to-server measurement. Use the [handoff example](../07-data-dictionaries/lead-and-event-checks.md) to explain the method. Keep results tied to their [original cases](../00-positioning/proof-points.md).
+
 These story routes are designed to answer the employer's actual question: **what does this evidence show Jared can do for this organization?**
 
 Use the strongest relevant supported evidence first. Keep factual and causal controls in the governed claim system rather than turning caveats into the thesis of the answer.

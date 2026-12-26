@@ -1,5 +1,7 @@
 # A short guide to the portfolio
 
+[Read the full scope](growth-capabilities.md) for hands-on configuration, omnichannel media, SEO and AEO, content, and team leadership.
+
 [Start with a media decision](../scenarios/publisher-renewal.md). Two publishers spend the same budget. The one with fewer inquiries gets another test.
 
 | Question | Where to look |

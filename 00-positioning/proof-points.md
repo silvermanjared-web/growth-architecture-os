@@ -4,20 +4,25 @@
 
 These are responsibilities. The [campaign walkthrough](../02-growth-architecture/b2b-demand-generation.md) and [renewal exercise](../scenarios/publisher-renewal.md) illustrate the decisions with fictional details.
 
-- I size audiences, forecast demand, plan and buy media, research publishers, and negotiate placement, reporting, and commercial terms.
-- I develop banner, audio, and video creative and plan how blogs, newsletters, podcasts, and landing pages support an offer.
-- I build segmented email series, review deliverability, and connect HubSpot workflows to Salesforce records and sales follow-up.
-- I plan attribution, implement and check browser tagging, and map how consent choices should govern browser and proposed server-side events.
+- I research audiences by role and geography, size markets, forecast demand, plan and buy media, evaluate partners, and negotiate rates, placements, and reporting.
+- I write brand and editorial guidelines, develop banner, audio, and video ads, and connect blogs, podcasts, and newsletters to web content and landing page tests.
+- I configured HubSpot CRM, its Salesforce sync, and marketing automation. I build segmented email series, check deliverability, and test lead routing and sales follow-up.
+- I configured marketing attribution, tagging, consent management, and server-to-server measurement. I check how privacy choices and conversion events move between systems.
+- My omnichannel planning covers paid search, paid social, display, print, out-of-home media, linear and streaming television, and audio.
+- I work on SEO, answer engine optimization, and organic content strategy. I set up and consolidate social profiles, maintain content calendars, and establish business listings and review profiles.
+- I apply product and project management to marketing technology, coordinate work across teams, and use AI to support research, creative work, analysis, and quality checks.
+
+[Explore these responsibilities](../docs/growth-capabilities.md) · [Trace one request](../07-data-dictionaries/lead-and-event-checks.md)
 
 ## Documented outcomes and historical scope
 
 | Evidence | Supported result or scope | What it demonstrates |
 |---|---|---|
-| Recent enterprise scope | $15M+ in media across 180+ institutions inside a $700M PE-backed education enterprise | Enterprise portfolio scale; ability to connect investment, performance, CRO, measurement, agencies, and leadership decisions |
+| Education portfolio scope | $15M+ in media across 180+ institutions inside a $700M PE-backed education enterprise | Enterprise portfolio scale; ability to connect investment, performance, CRO, measurement, agencies, and leadership decisions |
 | Operating transformation | Governed performance-media and CRO model across three of four business units with five CRO workstreams | Cross-functional transformation and operating-model leadership |
 | Capital allocation | Directed a $500K cross-market reallocation across priority markets, including the flagship school, while tying decisions to downstream enrollment signals | Portfolio judgment and willingness to move capital as performance conditions change |
 | Channel-allocation experiment | Ran a separate nine-school Meta-versus-paid-search test; the right allocation depended on school economics, available scale, and downstream conversion quality | Experimental discipline and school-level capital-allocation judgment |
-| Recent funnel outcome | Following YouTube reintroduction within the broader acquisition mix, portfolio lead-to-enrollment improved from approximately 17% to 28% | Full-funnel thinking and use of observed downstream movement to inform channel planning without overstating causality |
+| Historical enrollment outcome | Following YouTube reintroduction within the broader acquisition mix, portfolio lead-to-enrollment improved from approximately 17% to 28% | Full-funnel thinking and use of observed downstream movement to inform channel planning without overstating causality |
 | Measurement architecture | Strengthened platform-to-Salesforce signals, reporting QA, attribution, dashboard interfaces, and deeper-funnel optimization inputs; evaluated MarTech integrations and interpreted MMM outputs | Ability to improve the information architecture behind bidding, allocation, and executive decisions |
 | Agency selection and governance | Led agency RFP and partner evaluation, including removing one partner and elevating another based on capability, performance, economics, and operating fit | Commercial judgment across partner selection, accountability, and operating-model design |
 | In-house capability building | Built an in-house media capability from scratch across three business units outside Online Schools and developed a direct report from limited media literacy to independent operating capability | Team building, coaching, in-housing, and durable internal capability |

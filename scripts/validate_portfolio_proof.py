@@ -36,7 +36,7 @@ for member in members:
         raise SystemExit(f"member has no capabilities: {member['member']}")
 
 featured = json.loads((ROOT / "_meta/content-map.json").read_text())["featured"]
-for name in ("campaign", "renewal", "voice"):
+for name in ("campaign", "renewal", "voice", "scope", "event_checks", "brief"):
     if not (ROOT / featured[name]).is_file():
         raise SystemExit(f"missing featured page: {name}")
 
@@ -45,7 +45,7 @@ registry = json.loads((claims / "claims-registry.json").read_text())["claims"]
 by_id = {c["id"]: c for c in registry}
 aliases = json.loads((claims / "intent-aliases.json").read_text())
 routes = {r["route_id"]: r for r in map(json.loads, (claims / "semantic-routes.jsonl").read_text().splitlines())}
-for topic in ("media_buying", "creative", "crm_email", "measurement"):
+for topic in ("media_buying", "creative", "crm_email", "measurement", "omnichannel", "discovery", "delivery"):
     route_id = "b2b_" + topic
     claim = by_id["b2b." + topic]
     if claim["metric"] is not None or claim["causal_state"] != "scope_only":

@@ -1,5 +1,9 @@
 # Positioning
 
+## Integrated growth leadership
+
+[Recent work](../docs/growth-capabilities.md) connects market sizing and negotiation with brand, creative, media, marketing technology, and analytics. Jared configured HubSpot, the Salesforce sync, marketing attribution, consent management, tagging, and server-to-server measurement. Use the [handoff example](../07-data-dictionaries/lead-and-event-checks.md) to explain the method. Keep results tied to their [original cases](../00-positioning/proof-points.md).
+
 This directory translates governed career evidence into employer-facing positioning.
 
 ## Objective
@@ -10,14 +14,14 @@ The evidence system in `../00-positioning/claims/` controls what may be claimed.
 
 ## Start here
 
-- [`hireability-standard.md`](hireability-standard.md) — canonical Tier 1 quality contract and 100-point model
-- [`positioning-contract.md`](positioning-contract.md) — evidence-to-positioning authority split
-- [`hireability-audit.md`](hireability-audit.md) — current public-surface audit
-- [`quality-scorecard.md`](quality-scorecard.md) — human-readable Tier 1 scoring
-- [`role-targeting.md`](role-targeting.md) — target roles and environments
-- [`recruiter-talking-points.md`](recruiter-talking-points.md) — recruiter-facing value proposition
-- [`interview-stories.md`](interview-stories.md) — evidence-to-employer-value story routes
-- [`release-checklist.md`](release-checklist.md) — pre-release QA
+- [`hireability-standard.md`](hireability-standard.md). Canonical Tier 1 quality contract and 100-point model
+- [`positioning-contract.md`](positioning-contract.md). Evidence-to-positioning authority split
+- [`hireability-audit.md`](hireability-audit.md). Current public-surface audit
+- [`quality-scorecard.md`](quality-scorecard.md). Human-readable Tier 1 scoring
+- [`role-targeting.md`](role-targeting.md). Target roles and environments
+- [`recruiter-talking-points.md`](recruiter-talking-points.md). Recruiter-facing value proposition
+- [`interview-stories.md`](interview-stories.md). Evidence-to-employer-value story routes
+- [`release-checklist.md`](release-checklist.md). Pre-release QA
 
 ## Positioning rule
 

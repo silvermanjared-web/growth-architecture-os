@@ -22,8 +22,11 @@
   "agency_selection_governance": ["agency RFP", "select an agency", "replace an agency", "agency evaluation", "agency relationship management", "agency coaching"],
   "inhouse_capability_build": ["build in-house team", "in-housing", "develop direct report", "media literacy", "capability building", "team from scratch"],
   "forecasting_governance": ["forecasting", "forecast process", "multi-factor forecast", "planning assumptions", "MMM inputs", "CapEd planning"],
-  "b2b_media_buying": ["audience sizing", "media buying", "publisher negotiation", "partner research", "B2B media forecasting"],
-  "b2b_creative": ["banner creative", "audio ads", "video production", "podcasts", "newsletters", "blog planning"],
-  "b2b_crm_email": ["HubSpot", "Salesforce integration", "email series", "deliverability", "CRM routing", "lead handoff"],
-  "b2b_measurement": ["consent management", "marketing attribution", "browser tagging", "server-side measurement", "privacy choices"]
+  "b2b_media_buying": ["audience sizing", "media buying", "publisher negotiation", "partner research", "B2B media forecasting", "geographic sizing", "market research", "audience research", "partner negotiations"],
+  "b2b_creative": ["banner creative", "audio ads", "video production", "podcasts", "newsletters", "blog planning", "brand guidelines", "editorial guidelines", "ad creative", "audio creative", "display banners", "blogs", "content strategy", "landing pages", "web optimization"],
+  "b2b_crm_email": ["HubSpot", "Salesforce integration", "email series", "deliverability", "CRM routing", "lead handoff", "HubSpot CRM configuration", "CRM sync", "email marketing", "marketing automation", "MarTech", "marketing operations"],
+  "b2b_measurement": ["consent management", "marketing attribution", "browser tagging", "server-side measurement", "privacy choices", "server-to-server tracking", "server-side tagging", "marketing measurement", "consent", "privacy", "analytics"],
+  "b2b_omnichannel": ["omnichannel", "print media", "OOH", "out of home", "linear TV", "streaming TV", "connected TV", "streaming audio", "paid search", "paid social"],
+  "b2b_discovery": ["SEO", "AEO", "answer engine optimization", "organic social", "business profiles", "review sites", "content calendars"],
+  "b2b_delivery": ["product management", "project management", "organizational design", "business insights", "AI-powered marketing", "AI-enabled marketing", "marketing analytics"]
 }

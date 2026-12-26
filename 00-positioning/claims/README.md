@@ -1,5 +1,7 @@
 # Semantically Governed Claims
 
+[Recent responsibilities](../proof-points.md) cover configuration, media, creative, discovery, and delivery. Jared confirmed this scope on December 26, 2026. The registry keeps these entries separate from historical metrics. [See the work](../../docs/growth-capabilities.md).
+
 This directory is the public, inspectable evidence-routing layer behind Jared Silverman's professional positioning.
 
 It is intentionally not a resume, cover letter, application-answer bank, compensation policy, or repository of private employer data. It shows how approved public claims are admitted, bounded, ranked, and selected when an evaluator is testing a specific capability.
@@ -29,10 +31,10 @@ If two layers conflict, the higher authority controls.
 
 ## Files
 
-- [`claims-registry.json`](claims-registry.json) — machine-readable public claim authority.
-- [`semantic-routes.jsonl`](semantic-routes.jsonl) — competency routing and evidence preference rules.
-- [`semantic-governance.md`](semantic-governance.md) — SG0-SG3 admission, closure, conflict, and fail-closed behavior.
-- [`../proof-points.md`](../proof-points.md) — concise human-facing entry point.
+- [`claims-registry.json`](claims-registry.json). Machine-readable public claim authority.
+- [`semantic-routes.jsonl`](semantic-routes.jsonl). Competency routing and evidence preference rules.
+- [`semantic-governance.md`](semantic-governance.md). SG0-SG3 admission, closure, conflict, and fail-closed behavior.
+- [`../proof-points.md`](../proof-points.md). Concise human-facing entry point.
 
 ## What the registry stores
 

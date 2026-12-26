@@ -34,8 +34,8 @@ For the email series, I’d separate delivery of the requested worksheet from op
 
 ## Check the measurement
 
-I map which browser tags and proposed server-side events can run for each consent choice. I test a refusal, an acceptance, and a later withdrawal. Where both paths report the same permitted event, I specify a shared event ID and verify the count. A server route has to respect the same choices.
+I map which browser tags and server-side events can run for each consent choice. I test a refusal, an acceptance, and a later withdrawal. Where both paths report the same permitted event, I specify a shared event ID and verify the count. A server route has to respect the same choices.
 
 I reconcile unique requests, assigned sales tasks, and accepted opportunities. Marketing owns the source and offer. Sales owns qualification. Operations checks routing and duplicates. Engineering checks event delivery. I bring those findings back to the budget owner with a recommendation.
 
-[Decide whether to renew the buy](../scenarios/publisher-renewal.md) · [Check the measurement taxonomy](../03-playbooks/measurement-taxonomy-cleanup.md) · [Return to Growth Architecture OS](../README.md)
+[Check the CRM and event records](../07-data-dictionaries/lead-and-event-checks.md) · [Decide whether to renew the buy](../scenarios/publisher-renewal.md) · [Check the measurement taxonomy](../03-playbooks/measurement-taxonomy-cleanup.md) · [Return to Growth Architecture OS](../README.md)

@@ -1,9 +1,11 @@
 # Jared Silverman
 
-Jared Silverman is a growth and marketing transformation leader with 15+ years in performance media, measurement, and marketing operations. He has directed $100M+ programs and led teams of 30+ across strategy, analytics, and media.
+Jared Silverman is a growth and marketing transformation executive with 15+ years in agency and in-house roles. He has directed $100M+ programs and teams of 30+ across media, analytics, and strategy.
 
-His recent B2B work spans the decision to buy an audience through the follow-up a sales rep receives. He sizes audiences, forecasts demand, negotiates media buys, develops creative, and tests landing pages. He connects email programs and HubSpot workflows with Salesforce, reviews deliverability, and plans how consent choices should govern measurement across browser and server-side events.
+His work connects omnichannel planning and buying with creative production, content strategy, web conversion, and marketing technology. He researches audiences and markets, forecasts demand, negotiates with media partners, and develops brand and editorial guidelines. His experience spans paid and organic search, social, print, outdoor, television, audio, and video.
 
-At NP Digital, Jared redesigned the largest paid media division’s responsibilities and quality reviews. WEX approved applications grew approximately 500% after a phased rebuild he led. At Stand Together, web-qualified engagements increased 86% year over year.
+Jared configured HubSpot CRM, Salesforce synchronization, marketing automation, attribution, consent management, tagging, and server-to-server measurement. He applies product and project management to the work, from setting requirements to testing what sales receives.
 
-[How Jared works](professional-narrative.md) · [Selected evidence](proof-points.md) · [Watch the career reel](https://www.jaredmediagroup.com/#career)
+At NP Digital, he redesigned the agency’s largest paid media division. Approved applications grew approximately 500% after a phased rebuild he led for WEX. At Stand Together, web-qualified engagements rose 86% year over year.
+
+[Capabilities](../docs/growth-capabilities.md) · [Evidence](proof-points.md) · [Career reel](https://www.jaredmediagroup.com/#career)
