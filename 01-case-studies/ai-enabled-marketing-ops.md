@@ -1,28 +1,17 @@
-# Case Study: AI-Enabled Marketing Operations
+# Marketing operations | What can a reviewer check?
 
-## Context
+I use AI to scale campaign monitoring and reporting. Before we apply a check to every account, I ask a colleague to trace one flagged change back to the source.
 
-Growth teams often repeat the same diagnostic, reporting, and communication work every week.
+I’ve built workflows that flag changes in performance and help reviewers check the figures in a weekly brief. The person responsible for the budget decides whether to act.
 
-## Challenge
+## A fictional Friday review
 
-The opportunity was to make repeated work faster without lowering judgment or creating generic output.
+Suppose applications rose while the approvals report stopped updating. A draft could give an accurate count of applications and still recommend the wrong budget.
 
-## Approach
+I’d have the reviewer check three things.
 
-Jared built AI-assisted workflows around:
+1. Compare the reporting dates for submissions and approvals.
+2. Identify which conclusion depends on the missing data.
+3. Ask the budget owner whether the cost of waiting justifies a change.
 
-- performance summaries
-- executive briefs
-- case study extraction
-- communication QA
-- playbook creation
-- source-aware drafting
-
-## Outcome
-
-The work created a practical operating layer for turning repeated marketing tasks into reusable systems.
-
-## Reusable lesson
-
-AI is most useful when it improves workflow quality and preserves human judgment.
+[Read the resulting note](../05-templates/decision-memo-template.md) · [Inspect the AI reference](../04-ai-systems/ai-operating-system-reference/)

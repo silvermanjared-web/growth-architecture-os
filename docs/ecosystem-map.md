@@ -1,77 +1,53 @@
-# GitHub Ecosystem Map
+# How the GitHub projects work together
 
-The public repositories are one portfolio system, not a collection of unrelated coding exercises.
+A publisher wants another quarter. The report shows twice as many inquiries as the other placement. Great. How many did sales accept?
 
-They show how I move from growth leadership and decision architecture into AI-enabled intelligence, bounded execution, context engineering, and privacy-safe publication.
+In this [fictional campaign](../scenarios/publisher-renewal.md), display brought in 120 inquiries and the newsletter brought in 60. Sales accepted four opportunities from display and eight from the newsletter. I’d buy one more newsletter placement and check the sales records before committing to a quarter.
 
-## System roles
+Here’s where I’d turn if a colleague wanted to check my recommendation.
 
-| Repository | Role in the system | What it proves |
-|---|---|---|
-| `silvermanjared-web` | Profile and front door | Executive narrative, proof routing, and portfolio navigation |
-| `growth-architecture-os` | Operating-system hub | Growth leadership, capital allocation, diagnostics, playbooks, and the canonical AI operating-system reference |
-| `marketing-intelligence-agent` | Intelligence layer | Source-aware synthesis, capability discovery, modular agent routing, and receipts |
-| `marketing-ops-toolkit` | Execution layer | Deterministic checks, platform utilities, and five bounded mutation contracts |
-| `marketing-ops-playbooks` | Method layer | Repeatable taxonomy, QA, funnel, governance, and performance-diagnostic playbooks |
-| `brand-context-system` | AI context & design layer | Structured source context through reviewed extraction into tokens, CSS, and component contracts |
-| `brand-design-system-starter` | Historical implementation reference | Earlier standalone design-system implementation retained for portfolio history |
-| `private-to-public-release-gate` | Publication boundary | Privacy scanning, explicit export decisions, allowlisted overlays, and Git-aware drift checks |
+## Where to start
 
-## Canonical AI architecture
+| Question | Repository | What to look for |
+| --- | --- | --- |
+| Who made the call? | [`silvermanjared-web`](https://github.com/silvermanjared-web) | My role, the teams I worked with, and links to the cases |
+| What would change the decision? | [`growth-architecture-os`](../README.md) | Investment decisions, operating models, diagnostics, playbooks, and the shared technical reference |
+| Can we trust the count? | [`marketing-ops-playbooks`](https://github.com/silvermanjared-web/marketing-ops-playbooks) | Checks for campaign naming, funnel data, quality, ownership, and performance |
+| What changed since the last review? | [`marketing-intelligence-agent`](https://github.com/silvermanjared-web/marketing-intelligence-agent) | Briefs tied to sources, capability discovery, task routing, and records of each run |
+| What can the tool change? | [`marketing-ops-toolkit`](https://github.com/silvermanjared-web/marketing-ops-toolkit) | Repeatable checks, platform utilities, and five contracts that limit what each write can change |
+| How does approved artwork become a component? | [`brand-context-system`](https://github.com/silvermanjared-web/brand-context-system) | Source records, reviewed design extraction, design tokens, style sheets, and component contracts |
+| What did the earlier version look like? | `brand-design-system-starter` | The earlier standalone design system, kept for historical reference |
+| What can we publish? | [`private-to-public-release-gate`](https://github.com/silvermanjared-web/private-to-public-release-gate) | Explicit export decisions, privacy scans, approved overlays, and Git comparisons that flag unexpected changes |
 
-The shared technical pattern is documented and tested in [AI Operating System Reference](../04-ai-systems/ai-operating-system-reference/README.md).
+[Choose a question by role](evaluator-paths.md) · [Compare the tools](capability-catalog.md)
+
+## How a team checks the work
+
+I use AI to help run the same campaign checks across markets. If a check flags a change, the next person needs to see which source it used, what it found, and whether it changed anything.
+
+The [AI Operating System Reference](../04-ai-systems/ai-operating-system-reference/README.md) documents and tests that sequence. The diagram shows how each project can inform a decision. Each runs independently.
 
 ```mermaid
 flowchart LR
-    G[Growth Architecture OS] --> I[Marketing Intelligence Agent]
+    G[Growth Architecture OS] --> M[Marketing Ops Playbooks]
+    G --> I[Marketing Intelligence Agent]
     G --> O[Marketing Ops Toolkit]
-    G --> C[AI Context & Design System]
+    G --> C[Brand Context System]
     G --> P[Private-to-Public Release Gate]
-    I --> D[Decisions]
+    M --> D[Decisions]
+    I --> D
     O --> D
     C --> D
     P --> D
 ```
 
-The architecture is intentionally simple:
+1. Check the source, the reporting period, and the definition of the result.
+2. Look up the operations the tool supports and whether each can read or write.
+3. Send the task to the tool that owns that operation.
+4. Before a write, [check the target, permitted inputs, and required approval](../04-ai-systems/ai-operating-system-reference/docs/bounded-execution.md).
+5. Keep the execution receipt so another person or software client can check what ran.
+6. Return the evidence to the person who can approve the next investment.
 
-1. establish trustworthy context;
-2. expose real capabilities;
-3. route work to a narrow executor;
-4. constrain mutation at the capability boundary;
-5. return evidence;
-6. preserve human authority where consequence requires it.
+## Who owns each project?
 
-## Portfolio logic
-
-The throughline is not “I write code.”
-
-It is: **I design growth operating systems, and I now have enough AI and software capability to build the infrastructure around those systems directly.**
-
-The repositories demonstrate different parts of that thesis:
-
-- business and capital-allocation judgment;
-- operating-model design;
-- source and measurement discipline;
-- AI context engineering;
-- agent and client interoperability;
-- deterministic automation;
-- bounded mutation;
-- self-maintaining workflows;
-- privacy-safe publication;
-- evidence-driven execution.
-
-## Reader paths
-
-- Growth leadership: start in `growth-architecture-os`.
-- AI systems: start in [AI Operating System Reference](../04-ai-systems/ai-operating-system-reference/README.md).
-- Agentic intelligence: open `marketing-intelligence-agent`.
-- Execution architecture: open `marketing-ops-toolkit`.
-- Context engineering and design: open `brand-context-system`.
-- Technical governance: open `private-to-public-release-gate`.
-
-See [Evaluator Paths](evaluator-paths.md) for role-specific navigation.
-
-## Source-of-truth note
-
-Growth Architecture OS is the canonical relationship map for the public portfolio. Inclusion in the ecosystem does not mean every repository is generated from the same private source. The release gate describes how private-derived publication can be governed when that relationship exists.
+Growth Architecture OS maintains the [shared terms](common-language.md) and [relationships between projects](public-federation.md). Each project owns its implementation, tests, and maintenance. For work drawn from a private source, the release gate checks the proposed public files against the export decision.

@@ -1,69 +1,73 @@
-# Capabilities
+# What I build and what the tools can do
 
-## B2B marketing work
+## How I check a campaign
 
-My [full scope](growth-capabilities.md) covers media, web, creative, and marketing technology, including the configuration I handle directly. The [campaign walkthrough](../02-growth-architecture/b2b-demand-generation.md) illustrates them. The software inventory below lists separate tools.
+A buyer asked for a call. Did a sales rep get the request?
+
+I start with the offer, follow the form submission into HubSpot, and check the task in Salesforce. [Trace a sample campaign](../02-growth-architecture/b2b-demand-generation.md) or [see what I configured directly](growth-capabilities.md).
 
 | Area | What I work on |
 | --- | --- |
-| Investment | Forecasts, audience sizing, media planning, buying, publisher research, and negotiation |
-| Creative and conversion | Banners, audio, video, landing pages, conversion tests, podcasts, blog posts, and newsletters |
-| Marketing operations | HubSpot and Salesforce integration, lead routing, segmentation, email series, and deliverability |
-| Measurement | Consent management, tagging, server-to-server measurement setup, attribution, sales qualification, and reporting |
-| Organic discovery | SEO, AEO, organic social, business profiles, and review sites |
-| Media mix | Geographic research, paid search and social, display, print, outdoor, linear and streaming TV, and audio |
-| Delivery | Product and project management, team design, AI-assisted research, analytics, and quality checks |
+| Investment | Forecast demand, size the audience, research publishers, negotiate terms, and plan and buy media |
+| Creative and conversion | Develop banners, audio, video, landing pages, blogs, podcasts, and newsletters, then test the offer and conversion path |
+| Marketing operations | Configure HubSpot and its Salesforce integration, check lead routing, segment audiences, build email series, and test delivery |
+| Measurement | Set up consent management, tagging, server-to-server measurement, and attribution. Check reporting against the requests sales qualified |
+| Organic discovery | Manage search engine optimization (SEO), answer engine optimization (AEO), organic social, business profiles, and review sites |
+| Media mix | Compare geographic markets for paid search, paid social, display, print, outdoor, linear and streaming TV, and audio |
+| Delivery | Manage products and projects, define team roles, and use AI to scale campaign checks and reporting |
 
-[See how I make the renewal decision](../scenarios/publisher-renewal.md)
+[See how the numbers change a renewal decision](../scenarios/publisher-renewal.md)
 
 ## Growth architecture
 
-| Capability | Owner | Evidence |
-|---|---|---|
-| Growth-system diagnosis | Growth Architecture OS | Diagnostic lenses, operating models, case studies |
-| Capital-allocation reasoning | Growth Architecture OS | Media-to-financial-outcomes model |
-| Forecast and scenario framing | Growth Architecture OS | Case studies and planning references |
-| Agency operating-model design | Growth Architecture OS | Agency governance and selection artifacts |
-| CRO operating architecture | Growth Architecture OS | CRO playbooks and case evidence |
-| Measurement architecture | Growth Architecture OS | Measurement case studies and data dictionaries |
-| Executive decision cadence | Growth Architecture OS | First-90-days and operating-model artifacts |
-| Full-cycle learning | Marketing Ops Playbooks | Brief → plan → execute → learn → feed forward |
+| Decision | Who owns the method? | What to examine |
+| --- | --- | --- |
+| Where did we lose the buyer? | Growth Architecture OS | [Lead quality audit](../03-playbooks/lead-quality-audit.md), operating models, and case studies |
+| What can we afford to pay? | Growth Architecture OS | [Media costs and financial outcomes](../06-reference/media-metrics-to-financial-outcomes.md) |
+| What if our forecast is wrong? | Growth Architecture OS | [Scenarios](../scenarios/) and planning assumptions |
+| Who owns the next review? | Growth Architecture OS | Agency selection criteria, responsibilities, and [quality reviews](../01-case-studies/np-digital-paid-media-reset.md) |
+| What should we test first? | Growth Architecture OS | [Conversion rate optimization (CRO) playbook](../03-playbooks/cro-roadmap-playbook.md) and cases |
+| Do sales and marketing count the same thing? | Growth Architecture OS | [Funnel definitions](../07-data-dictionaries/funnel-definitions.md), data dictionaries, and measurement cases |
+| When do we revisit the decision? | Growth Architecture OS | [First 90 days](../03-playbooks/first-90-days.md) and operating reviews |
+| What should the next brief carry forward? | Marketing Ops Playbooks | The original brief, the plan, what ran, and what the team learned |
 
 ## Intelligence
 
+A preview lets the team check a proposed change. A write can change a file or a setting within the limits of the operation.
+
 | Capability | Owner | Effect |
 |---|---|---|
-| Intelligence briefing | Marketing Intelligence Agent | Observe / synthesize |
-| Health scanning | Marketing Intelligence Agent | Observe |
-| File-organization preview | Marketing Intelligence Agent | Propose |
-| Bounded file organization | Marketing Intelligence Agent | Mutate with confirmation |
-| System audit | Marketing Intelligence Agent | Observe |
-| Capability discovery | Marketing Intelligence Agent | Observe |
-| Structured execution receipts | Marketing Intelligence Agent | Evidence |
+| Intelligence briefing | Marketing Intelligence Agent | Read sources and summarize findings |
+| Health scanning | Marketing Intelligence Agent | Read only |
+| File-organization preview | Marketing Intelligence Agent | Propose a change |
+| Bounded file organization | Marketing Intelligence Agent | Apply the approved file changes after confirmation |
+| System audit | Marketing Intelligence Agent | Read only |
+| Capability discovery | Marketing Intelligence Agent | Read only |
+| Structured execution receipts | Marketing Intelligence Agent | Record what ran |
 
 ## Marketing execution
 
 | Capability | Owner | Effect |
 |---|---|---|
-| Gmail rule preview | Marketing Ops Toolkit | Observe |
-| Campaign health audit | Marketing Ops Toolkit | Observe |
-| Reviewed inbox-rule application | Marketing Ops Toolkit | Bounded mutation |
-| Local processing-state reset | Marketing Ops Toolkit | Bounded mutation |
-| Executive brief write | Marketing Ops Toolkit | Bounded mutation |
-| Audit snapshot write | Marketing Ops Toolkit | Bounded mutation |
-| Recommendation export | Marketing Ops Toolkit | Bounded mutation |
+| Gmail rule preview | Marketing Ops Toolkit | Read only |
+| Campaign health audit | Marketing Ops Toolkit | Read only |
+| Reviewed inbox-rule application | Marketing Ops Toolkit | Limited write |
+| Local processing-state reset | Marketing Ops Toolkit | Limited write |
+| Executive brief write | Marketing Ops Toolkit | Limited write |
+| Audit snapshot write | Marketing Ops Toolkit | Limited write |
+| Recommendation export | Marketing Ops Toolkit | Limited write |
 
 ## Methods and diagnostics
 
 | Capability | Owner |
 |---|---|
-| UTM taxonomy validation | Marketing Ops Playbooks |
+| Validate campaign tracking parameters against the UTM naming rules | Marketing Ops Playbooks |
 | Funnel-data validation | Marketing Ops Playbooks |
 | Data sanity checks | Marketing Ops Playbooks |
 | Negative-keyword classification | Marketing Ops Playbooks |
 | Performance-media diagnosis | Marketing Ops Playbooks |
 | CRO test planning | Marketing Ops Playbooks |
-| LTV/CAC audit | Marketing Ops Playbooks |
+| Compare customer lifetime value with acquisition cost (LTV/CAC) | Marketing Ops Playbooks |
 | Competitive analysis | Marketing Ops Playbooks |
 | Full-cycle learning brief | Marketing Ops Playbooks |
 
@@ -71,13 +75,13 @@ My [full scope](growth-capabilities.md) covers media, web, creative, and marketi
 
 | Capability | Owner |
 |---|---|
-| Structured brand context | AI Context & Design System |
-| Source provenance | AI Context & Design System |
-| AI-assisted design extraction | AI Context & Design System |
-| Canonical design tokens | AI Context & Design System |
-| Generated CSS variables | AI Context & Design System |
-| Component contracts | AI Context & Design System |
-| Context / manifest validation | AI Context & Design System |
+| Structured brand context | Brand Context System |
+| Source provenance | Brand Context System |
+| Use AI to extract design specifications from approved sources | Brand Context System |
+| Canonical design tokens | Brand Context System |
+| Generate CSS variables for stylesheets | Brand Context System |
+| Component contracts | Brand Context System |
+| Validate source context and the manifest | Brand Context System |
 
 ## Publication and security
 
@@ -90,17 +94,8 @@ My [full scope](growth-capabilities.md) covers media, web, creative, and marketi
 | Privacy-safe findings | Private-to-Public Release Gate |
 | Release pass/fail evidence | Private-to-Public Release Gate |
 
-## Shared architecture
+## How the projects work together
 
-All members can participate in:
+Each project describes what it owns, what it can do, and which changes it can make. Teams can use shared terms, member and capability contracts, structured execution receipts, and synthetic examples to test the work independently.
 
-- common terminology;
-- federation member contracts;
-- capability contracts;
-- structured receipts;
-- synthetic proof scenarios;
-- bounded authority;
-- independent validation;
-- optional horizontal interoperability.
-
-See [Public Portfolio Federation](public-federation.md).
+When one tool needs another’s output, check the [project map](ecosystem-map.md) and [shared contracts](public-federation.md) before connecting them.

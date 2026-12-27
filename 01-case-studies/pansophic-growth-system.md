@@ -1,111 +1,33 @@
-# Case Study: Multi-Brand Education Growth System
+# Pansophic Learning | Where should the next dollar go?
 
-## Context
+The plan put most of the additional money into social. The forecast assumed we’d buy search. Would the forecast still hold if we bought what the plan said?
 
-A $700M PE-backed education enterprise with 180+ institutions needed performance media, CRO, measurement, agency work, and investment decisions to operate as one system.
+I redirected much of that incremental investment toward search. The mismatch mattered because the assumptions behind the forecast determined how many applications the team expected the money to buy.
 
-The mandate spanned $15M+ in media across a complex portfolio and four business units: three run through an in-house performance media model, and Online Schools run under a separate model managed directly with agency support. The growth challenge was not just channel performance. It was system performance.
+## The portfolio
 
-## Problem
+From July 2025 to September 2026, I led performance media and conversion rate optimization (CRO) as Senior Director at Pansophic Learning. I managed $15 million or more in media across 180+ institutions at the $700 million private equity-backed education company.
 
-The environment had many moving parts:
+I built an in-house media function across three of four business units. I managed Online Schools, the fourth, directly with agency support. Earlier, as Pansophic’s agency lead at NP Digital, I led the [restructuring of 60 or more campaigns in under four weeks](pansophic-rapid-campaign-launch.md).
 
-- Multiple business units, institutions, agencies, and vendors
-- Paid search, paid social, Performance Max, programmatic, YouTube, CTV, and brand media
-- Enrollment-operations and web-development dependencies
-- CRO and measurement dependencies
-- Seasonal demand cycles and forecast pressure
-- Executive visibility and allocation decisions
+## Three separate investment decisions
 
-In that kind of environment, each team can optimize its own surface while the portfolio still lacks a shared view of spend, pacing, funnel quality, signal integrity, and ownership.
+**Which markets need the budget?** I directed a $500,000 shift across priority markets, including the flagship school. I weighed enrollment patterns alongside the forecast risk of leaving the money where it was.
 
-## Diagnosis
+**Should a school buy more search or more Meta leads?** I ran a separate test across nine schools. The answer varied with the economics of an enrollment, how much demand we could reach, and which leads progressed.
 
-The operating model needed stronger connective tissue across five layers:
+**What happened when YouTube returned to the mix?** In a separate period, the share of leads that enrolled rose from about 17% to 28% after YouTube returned. We used that observation in later planning. The portfolio figures cover the full mix, so we couldn’t isolate YouTube’s contribution.
 
-1. Media allocation logic
-2. Measurement and conversion standards
-3. Agency accountability
-4. CRO and landing-path discipline
-5. Executive decision cadence
-## Operating moves
+## How we made the decisions
 
-### Rebuild CRO as an operating model
+- **Forecasting.** I brought together roughly three to four years of performance history, media mix modeling results, agency estimates, and business goals. We revisited assumptions as demand changed. I also built forecasts, marketing initiatives, and plans for Capital Education (CapEd).
+- **Measurement.** We improved the connection between ad platforms and Salesforce. That let us check applications and enrollments alongside lead volume. I evaluated call tracking and other measurement tools and designed plans to test incremental impact and retention. Those were proposals.
+- **Conversion.** I set up five CRO workstreams across media, analytics, web, and business teams. We agreed on event definitions, naming, quality checks, budget pacing, reporting, and who would resolve issues. The work covered 150+ custom landing pages.
+- **Partners.** I led the agency selection process, reviewed pricing and scope, and reassigned responsibility between partners. I audited campaigns, coached agency teams, and brought decisions about cost and performance back to internal owners.
+- **People.** We decided which media work belonged inside each business unit. I coached a direct report to run media work independently.
 
-Established five CRO workstreams with common standards for conversion logic, taxonomy, QA, pacing, reporting, escalation, and cross-functional ownership.
+## The check I’d repeat
 
-The model made experimentation and conversion work less ad hoc across media, analytics, web, and business stakeholders.
+Put the forecast next to the actual buying plan. For each channel, point to the expected cost, the demand available, and the share of applicants likely to enroll. If the assumptions come from a different channel, fix the plan or rebuild the forecast before signing.
 
-### Move capital when the portfolio required it
-
-Directed a $500K cross-market media reallocation across priority markets, including the flagship school, when downstream performance and forecast risk justified moving investment.
-
-The point of the evidence is the allocation judgment and downstream orientation. It is not a claim of incremental revenue, profit, or savings.
-
-### Test channel allocation by school economics
-
-Ran a separate nine-school allocation test to determine when incremental investment should favor Meta lead generation versus paid search.
-
-The finding was not that one channel universally won. The right allocation depended on school-level economics, available scale, and downstream conversion quality.
-
-### Reintroduce YouTube and watch the deeper funnel
-
-Separately, YouTube was reintroduced within the broader acquisition mix. Following that change, portfolio lead-to-enrollment improved from approximately 17% to 28%, informing subsequent channel planning.
-
-The movement is treated as an observed portfolio outcome after the change, not proof of YouTube-only causality.
-
-### Scale conversion and measurement infrastructure
-
-Scaled acquisition and conversion infrastructure across 150+ custom landing pages while strengthening platform-to-Salesforce signals, reporting QA, attribution, dashboard interfaces, and deeper-funnel optimization inputs.
-
-The objective was to make applications and enrollments increasingly usable as bidding and allocation signals rather than optimizing only to lead volume. The work also included evaluation of call-tracking and measurement integrations, interpretation of MMM outputs, and design of incrementality and retention-testing roadmaps; proposed or modeled work remains distinct from realized outcomes.
-### Stabilize execution at speed (before the in-house role)
-
-As Pansophic's agency lead at NP Digital (April–June 2025), restructured 60+ campaigns in under four weeks during a high-pressure enrollment period, restoring clearer market, audience, and channel architecture while improving visibility into pacing and execution risk. That work preceded, and led to, the in-house Senior Director role.
-
-### Reset agency governance and decision rights
-
-Tightened scope, pricing, budget controls, performance accountability, escalation, and in-housing decision rights across media, creative, analytics, and CRO. Led agency RFP and partner-evaluation work, including removing one partner and elevating another based on capability, performance, economics, and operating fit.
-
-The objective was not more vendor management. It was clearer accountability and earlier visibility into operating and spend risk. Day to day, that also meant auditing campaign architecture and performance, coaching agency teams, and translating between specialist recommendations and internal business decisions.
-
-### Build internal capability instead of outsourcing the operating brain
-
-Stood up an in-house media capability from scratch across three business units outside Online Schools and developed a direct report from limited media literacy into independent operating capability.
-
-Online Schools, the fourth business unit, operated under a separate model, managed directly with agency support.
-
-The in-housing decision was therefore not simply about cost. It was about which knowledge, decision rights, and execution capability the organization needed to own.
-
-### Make forecasting decision infrastructure
-
-Instituted a multi-factor forecasting process using roughly three to four years of historical performance, MMM inputs, agency expertise, business goals, and iterative revision rather than relying on one assumption set.
-
-That forecasting discipline also exposed a separate incremental-investment problem: a social-heavy allocation did not match the search-based assumptions underneath the forecast. The plan was redirected heavily toward search so investment logic matched the demand and forecast basis.
-
-Separately, built marketing initiatives, forecasts, planning materials, and marketing plans for the Capital Education (CapEd) program.
-
-## Resulting operating model
-
-The portfolio moved toward a common decision system across:
-
-- Investment allocation and pacing
-- Campaign and audience architecture
-- Conversion definitions and measurement QA
-- CRO prioritization and rollout
-- Agency selection, scope, accountability, and partner coaching
-- In-house capability and people development
-- Multi-factor forecasting and planning discipline
-- Executive escalation and forecast risk
-
-## Why this matters
-
-The value is not simply better campaign management. It is better business control: leadership can see where demand is healthy, where signal is distorted, where investment should move, and which risks require a decision.
-
-## Claim boundaries
-
-The quantitative evidence in this case study is governed in `../00-positioning/claims/claims-registry.json`. The $500K reallocation, the nine-school Meta-versus-paid-search allocation test, and the YouTube-associated 17% to 28% lead-to-enrollment movement are three distinct pieces of evidence. The 17% to 28% movement is observational, not proof of YouTube-only causality. The 150+ landing pages and 60+ campaigns establish operating scale, not isolated causal outcomes.
-
-## Reusable lesson
-
-Complex growth portfolios need an operating model before they need more tactics. The system should make four things explicit: what we trust, who owns the decision, when risk escalates, and what should happen next.
+[Review the enrollment path](ohdela-cro-roadmap.md) · [Check the evidence](../00-positioning/proof-points.md) · [Explore other cases](README.md)

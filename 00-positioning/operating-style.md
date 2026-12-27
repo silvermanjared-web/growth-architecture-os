@@ -1,57 +1,19 @@
-# Operating Style
+# How I make a growth decision
 
-## Core sentence
+**I stabilize and scale growth systems.** I start with the people who have to make the call. If a buyer wants to renew a placement and sales can’t find the leads, both of them have information I need.
 
-I stabilize and scale growth systems by finding the highest-value defensible intervention relative to its effort, risk, and disruption. The goal is durable capability, not procedural overhead or dependence on heroics.
+## What I ask first
 
-## Operating pillars
+1. **Which decision can’t wait?** Find out when the inventory expires, who can commit the budget, and how easily we could change course.
+2. **Where do the accounts diverge?** Follow one response from the ad to the form, the customer record, and the first sales task. Repeat the check across the full group before estimating the size of the problem.
+3. **What can we leave alone?** Ask the team which steps work. If the problem starts at assignment, I’d fix the routing before asking creative to start over.
+4. **What would change my mind?** Agree on an early check, a later business outcome, and a date to revisit both. An early recovery in tracking tells us the repair worked. Sales still needs time to assess quality.
+5. **Could the team make this call tomorrow?** Write down the evidence, the decision owner, and when they should ask for help. Leave the next review in their hands.
 
-### Operating discipline
+## What I expect in a weekly review
 
-The minimum useful standards, ownership clarity, QA, and escalation paths that let existing teams perform without heroics or unnecessary permission loops.
+Bring a change worth acting on, the cost of waiting, and a recommendation. If I need the agency to flag a pacing issue, we agree on the threshold while there’s still time to move money. If two reports disagree, we identify which system owns each count.
 
-### Visibility that drives action
+I judge the review by what someone can do when they leave. Sometimes the right call is to give a test another week. It helps to know exactly what we’re waiting to learn.
 
-Performance, pacing, and funnel signals organized so risks show up early and decisions move faster.
-
-### Governance that improves performance
-
-Clean naming, measurement, agency alignment, and budget logic so optimization has a reliable foundation.
-
-### Decision-ready communication
-
-Reporting and analysis built for leadership decisions, not just channel commentary.
-
-### Reusable operating models
-
-Workflows and playbooks that preserve institutional knowledge and make the next decision easier.
-
-## How every engagement starts
-
-1. Listen to existing owners, understand the objective and preserve what works.
-2. Locate the constraint with enough evidence to distinguish signal from assumption.
-3. Propose the smallest defensible improvement and align decision rights before consequential action.
-4. Test for an early measurable signal; distinguish observation from proven causality.
-5. Codify only what teams need to repeat the judgment independently, then refine with their feedback.
-
-## What this looks like in practice
-
-I do not start with a deck full of opinions. I start by mapping the system.
-
-Where does demand actually come from? Which signals are trusted? Which reports conflict? Where does ownership break down? Which decisions are being made too slowly? Which agencies are executing without enough standards? Which internal teams are carrying undocumented process in their heads?
-
-Once that map is clear, the work becomes more practical. Fix the highest-leverage leaks. Protect what is already working. Clarify who owns what. Build the reporting layer leaders need. Create enough operating discipline that the system gets stronger instead of heavier.
-
-## What I try to avoid
-
-- Governance theater
-- Dashboard sprawl
-- Surprise escalations
-- Agency blame without standards
-- Strategy outsourced to vendors
-- AI workflows nobody adopts
-- Reporting that describes performance without helping a decision
-
-## The standard
-
-The system should surface the right problems early enough for the right owners to act.
+[Follow one inquiry](../07-data-dictionaries/lead-and-event-checks.md) · [Compare two placements](../scenarios/publisher-renewal.md) · [Write a decision note](../05-templates/decision-memo-template.md)

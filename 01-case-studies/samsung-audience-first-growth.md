@@ -1,25 +1,13 @@
-# Case Study: Audience-First Growth Strategy
+# Samsung | Who’s behind the search?
 
-## Context
+I’d start with two people who typed the same query. One is researching a product for the first time. The other already knows the model and wants to buy it. Would you show them the same ad?
 
-A major consumer technology brand needed to move beyond legacy media planning and scale with stronger relevance.
+That example illustrates the planning question I worked on for Samsung at Starcom and Performics. I led omnichannel media strategy, aligned the teams around audience segments, and trained colleagues to plan and measure campaigns by the people they needed to reach.
 
-## Challenge
+## What changed
 
-The existing digital media approach was too rooted in keyword-first thinking. Opportunity was high, but the operating model and team routines needed to catch up.
+We used audience segments to choose channels, shape the creative, and decide what to measure. A keyword became one clue to what someone needed. The team could use the same planning approach across other channels.
 
-## Approach
+During that period, **managed media investment doubled to $100 million in about six months**. That figure describes the size of the media program.
 
-Rebuilt the strategy around audience-first segmentation, refined measurement models, omnichannel planning, and team enablement.
-
-## Outcome
-
-Managed media investment doubled to $100M within approximately six months, with the audience-first model becoming a lasting reference point. The figure is managed media investment, not client revenue or profit.
-
-## Jared's role
-
-Led omnichannel media strategy, stakeholder alignment, and team upskilling during a critical growth period.
-
-## Reusable lesson
-
-Scale requires more than budget. It requires a planning model teams can understand, activate, measure, and repeat.
+[See the investment figures](../00-positioning/proof-points.md) · [Build an omnichannel brief](../05-templates/omnichannel-brief.md)

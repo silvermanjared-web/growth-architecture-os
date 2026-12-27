@@ -1,129 +1,30 @@
-# First 90 Days Playbook
+# My first 90 days
 
-## Core idea
+I start by asking the team to show me the last time they moved money. What did they see? Who could approve the change? How long did it take to learn whether they were right?
 
-Stabilize the system. Then scale it.
+The answer gives me a place to start without disrupting work that already runs well.
 
-The first 90 days should create control: clearer ownership, cleaner signals, faster decisions, and less dependency on heroics.
+## Days 1–30 | What can we trust?
 
-## The point
+- Ask leadership which business outcome matters this quarter. Compare that with the event each campaign uses to optimize spending.
+- Review the mix of search, social, video, and Performance Max against demand, seasonal peaks, and the time it takes a lead to progress.
+- Trace a call and a form. Identify any missing sources, duplicate counts, and differences between marketing and sales.
+- Ask internal and agency teams who recommends, approves, executes, and checks a change. Agree on which risks need attention today.
 
-Growth rarely breaks because the team lacks tactics.
+By day 30, I want a short [decision note](../05-templates/decision-memo-template.md), a shared [metric dictionary](../07-data-dictionaries/kpi-dictionary.md), and a sequence of repairs with owners. Include the agency’s view of what works.
 
-It breaks because the system is unclear.
+## Days 31–60 | Which repair would change a decision?
 
-The work is not to show up with a bag of tricks. The work is to map the machine, identify where decisions get distorted, and build enough operating discipline that good choices become easier to repeat.
+Choose the discrepancy with the largest consequence. If paid search looks less efficient because calls stopped reaching the report, I’d restore the missing count before shifting the budget.
 
-## What gets diagnosed
+Agree on channel allocation rules, the source for each outcome, and the checks an agency performs before launch. Put the next creative and conversion tests in order. Give each an owner, a cost, and a result that would change the plan.
 
-### 1. Demand reality
+By day 60, the team should be able to show its measurement plan, allocation rules, test schedule, and agency scorecard. I want a weekly review of spending and risks while there’s still time to act.
 
-Where volume, quality, seasonality, and constraints actually live.
+## Days 61–90 | Who makes the next call?
 
-### 2. Measurement integrity
+Have the internal owners run the review. Compare actual spending with the plan. Check what happened to the people who responded, which tests are ready for a decision, and where the agency needs direction.
 
-What is tracked, trusted, missing, duplicated, or under-attributed.
+Before the meeting ends, name the person who can move money and the point at which they need help. Set a date to check each decision. Carry unresolved questions into next quarter’s plan with the cost of waiting.
 
-### 3. Media allocation
-
-How budget moves across search, social, video, PMAX, calls, and forms.
-
-### 4. Agency and team model
-
-Who owns decisions, who executes, and where accountability breaks.
-
-### 5. Leadership cadence
-
-How risk reaches the right people before it becomes a surprise.
-
-## Days 1-30: Listen hard. Map reality. Find the leaks.
-
-Do not start by prescribing. Start by building a shared view of what is actually happening, where the risk sits, and which fixes will matter soonest.
-
-### Work
-
-- Audit media mix, measurement stack, agencies, team model, and funnel flow
-- Align leadership goals, stakeholder expectations, metric definitions, and decision rights
-- Separate urgent risk, quick wins, and deeper rebuilds
-- Create a simple readout: what works, what is risky, what needs a call
-
-### Output
-
-- Diagnostic memo
-- Risk map
-- Metric dictionary
-- Agency readout
-- Sequenced plan
-
-## Days 31-60: Rebuild the layer that makes execution trustworthy.
-
-This is where the diagnostic becomes operating infrastructure.
-
-Not a giant transformation program. A focused rebuild of the parts that distort spend, reporting, accountability, and speed.
-
-### Work
-
-- Tighten conversion definitions and source-of-truth reporting
-- Clarify call and form visibility
-- Define budget logic across channels
-- Build a CRO and creative test queue
-- Install agency standards and QA checkpoints
-- Create leadership-ready decision outputs
-
-### Output
-
-- Measurement plan
-- Allocation rules
-- CRO queue
-- Agency scorecard
-- Weekly risk read
-
-## Days 61-90: Move from recovery mode to operating rhythm.
-
-By this point, the question should shift from `what is broken?` to `how do we run this without constant escalation?`
-
-### Work
-
-- Establish weekly executive read
-- Create agency operating rhythm
-- Train internal owners on standards and workflows
-- Monitor pacing, signal quality, funnel movement, and channel mix
-- Make next tests and budget moves clear before the room leaves
-
-### Output
-
-- Repeatable cadence
-- Owner map
-- Decision rules
-- Exception-based management rhythm
-- Next-quarter roadmap
-
-## Stakeholder QA
-
-No takeover theater. No surprise blame. No vague ownership.
-
-The people around the system usually know more than the artifacts show. The work is to make the truth usable without making the room defensive.
-
-### Rules
-
-- Protect owner credibility
-- Separate process issues from personal judgment
-- Clarify who recommends, approves, executes, and escalates
-- Make agencies accountable through standards and cadence
-- Escalate by risk, timing, and reversibility
-
-## What leadership should have by day 90
-
-- Clear truth: what is working, what is distorted, and what cannot be trusted yet
-- Decision logic: when to shift spend, escalate risk, pause work, or push harder
-- Owner clarity: who owns the decision, execution, QA, and follow-up
-- Repeatable rhythm: a cadence that keeps pressure moving without manufacturing urgency
-
-## Standard
-
-By day 90, leadership should know:
-
-- What is working
-- What is risky
-- Who owns what
-- Where to invest next
+[Run a growth review](../docs/how-i-build-durable-growth.md) · [Audit lead quality](lead-quality-audit.md) · [Plan the next test](cro-roadmap-playbook.md)

@@ -1,29 +1,17 @@
-# Case Study: Global Enterprise Enablement
+# Global media | Could another region use the test?
 
-## Context
+A local team finds a better way to reach an audience. Before asking a second team to repeat it, I want to know which conditions made it work.
 
-Global media programs need shared standards without erasing local judgment.
+At Essence Global, I directed global digital media programs of $100 million or more and led teams of 30 or more across media, strategy, and analytics. The work spanned North America, Europe, the Middle East, Africa, Asia Pacific, Japan, and Latin America.
 
-Across large enterprise environments, the work required alignment across regions, platforms, teams, and operating rhythms.
+## What we shared
 
-## Challenge
+In one Google environment, we aligned planning and measurement practices across **21 platforms**. We put platform guidance, testing, and documentation into the work people already did to plan and review a buy.
 
-Best-practice documentation and platform standards can become compliance work that people ignore. The harder job is making the system useful enough that teams want to use it.
+A team in another region should be able to pick up a test, see who qualified, identify the comparison, and decide whether it could run the same test locally. Pricing, inventory, and audience behavior can change that decision.
 
-## Approach
+## What stays local
 
-Rebuilt documentation and enablement as operating infrastructure:
+For example, a market with a smaller audience might need a longer test to collect enough responses. I’d keep the definition of a qualified response consistent and ask that team to set a realistic timetable.
 
-- Connected platform guidance to real workflows
-- Embedded test-and-learn routines
-- Reduced repetitive team lift
-- Created a clearer source of truth
-- Made strategy easier to activate across regions and platforms
-
-## Outcome
-
-Public portfolio materials cite the highest adoption and participation in paid-media best-practice documentation history for one Google environment, with alignment across 21 distinct platforms.
-
-## Reusable lesson
-
-Enablement works when it reduces friction. Documentation is not the goal. Shared operating rhythm is.
+[Read the SAP case](sap-global-sem-playbooks.md) · [See the program and team figures](../00-positioning/proof-points.md)

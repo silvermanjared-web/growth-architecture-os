@@ -1,33 +1,27 @@
-# Leadership Principles
+# What my team can expect from me
 
-## Tell the truth early
+## Bring me the problem early
 
-Teams move faster when reality is visible. I would rather surface risk while there is still time to act than preserve comfort until the issue becomes expensive.
+If the forecast depends on a channel that can’t take the budget, I want to know while we still have choices. Bring the assumption you’re worried about and the next thing you’d check. We can work out the recommendation together.
 
-## Make the system legible
+## Walk through the handoff
 
-Most growth environments are not short on activity. They are short on clarity. My job is to make the system easier to understand: what is working, what is distorted, where risk lives, and what decision is needed.
+A lead can sit untouched even when everyone did what their instructions said. I’ll ask the person who built the form and the person who should get the task to show me the same record. That gives us a place to start.
 
-## Separate process issues from personal judgment
+## Be clear about who can decide
 
-Good people can work inside broken systems. I try to diagnose the operating model before blaming the operator. That creates more honest fixes and less defensive noise.
+The agency needs to know which changes it can make, when to flag a risk, and whose approval it needs to move money. I owe the same clarity to my own team.
 
-## Use governance to improve performance
+## Give people credit and room to change course
 
-Governance is not the point. Performance is. Standards, naming, QA, escalation paths, and agency routines matter because they make optimization possible.
+Name the person who caught the discrepancy. Explain which assumption changed. Give the team that inherited the work a chance to test the fix and share what they learned.
 
-## Protect credibility while changing direction
+## Ask for a recommendation
 
-Political QA is part of the work. A good fix should not require humiliating the people who inherited the current state. Give owners a path to adopt the answer.
+When someone brings me two options, I’ll ask which one they’d choose, what it costs, and what could change their mind. Then I’ll tell them where I agree and why. That’s how I coach someone to make the next call independently.
 
-## Build adoption cultures, not compliance checklists
+## Keep what people use
 
-This matters most in AI and operating-model change. A workflow only matters if people use it. Adoption requires usefulness, rhythm, and trust.
+A launch checklist earns its place if it helps someone catch a mistake. Before we scale a check across campaigns, I want to see a teammate run it on one account and explain what they found. If the team keeps working around a step, I want to see what makes it awkward.
 
-## Coach decision quality
-
-The goal is not to make teams complete more tasks. The goal is to help teams make better calls with cleaner information and less noise.
-
-## Leave the system stronger
-
-If the system only works because one person is watching every detail, it is not strong enough yet. The work should compound into playbooks, standards, and routines that survive the meeting.
+[See how we reviewed work at NP Digital](../01-case-studies/np-digital-paid-media-reset.md) · [How I make decisions](operating-style.md)

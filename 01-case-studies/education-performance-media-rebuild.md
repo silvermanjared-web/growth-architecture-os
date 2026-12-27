@@ -1,42 +1,20 @@
-# Case Study: Education Performance Media Rebuild
+# Education media | Are we comparing the same enrollment period?
 
-## Context
+One school may have had weeks to follow up with families. Another just opened enrollment. When I compare those two schools, I want to know how much time each family had to apply.
 
-A complex, multi-institution education portfolio needed a more consistent performance media operating model across acquisition, measurement, agency execution, and executive reporting.
+That illustrates the problem I worked on across an education portfolio. Account structures, spending schedules, and reporting varied by institution. I led the rebuild of how the teams reviewed media, enrollment, and agency work together.
 
-The issue was not a lack of campaign activity. The portfolio had too many differences in account structure, pacing, funnel visibility, and reporting practice for leaders to compare performance cleanly or intervene early when operating signals weakened.
+## What I changed
 
-## Challenge
+- Organized accounts and campaigns so teams could compare spending across schools and see which budgets were running ahead or behind.
+- Aligned application reporting and cost per enrollment with the decisions buyers and agencies needed to make.
+- Set expectations for when a partner could act, when to flag a risk, and who would review the result.
+- Brought exceptions to the people who could change the plan, along with the tradeoff and the next check.
 
-The diagnostic finding was structural: media execution, application-stage measurement, and portfolio governance were not working from one shared operating standard.
+We saw signs of improvement in the cost per enrollment, approved-application efficiency, and budget pacing. Local demand and other changes at each school also shaped those results.
 
-That made it harder to distinguish a media problem from a measurement, funnel, market, or execution problem. Cost-per-enrollment trends and approved-application quality could be obscured by inconsistent account architecture, uneven pacing, and reporting that described activity without producing a clear decision.
+## What I’d look at first
 
-## Approach
+Before shifting money, I’d compare groups with the same follow-up time. If the difference persists, I’d look at the offer, the application path, and the contact history. Each points to a different person who can help.
 
-Led a portfolio-level rebuild across account architecture, measurement discipline, agency governance, operating cadence, and reporting.
-
-Key moves included:
-
-- Established clearer account and campaign structures so performance could be reviewed consistently across institutions
-- Aligned optimization and reporting more closely to application-stage and cost-per-enrollment signals
-- Introduced portfolio-level pacing reviews to identify budget risk and reallocation needs earlier
-- Strengthened agency governance through shared expectations, issue escalation, and clearer ownership
-- Created a recurring operating cadence that connected media, funnel, and measurement findings to decisions
-- Reframed reporting around exceptions, tradeoffs, owners, and next actions instead of activity summaries
-
-The rebuild created a common operating language. Media results could be interpreted against funnel quality and enrollment efficiency, while pacing and execution problems became easier to isolate before they spread across the portfolio.
-
-## Outcome
-
-The portfolio observed directional improvements in cost-per-enrollment, approved-application efficiency, and budget pacing alongside this operating-model work.
-
-These are directional operating signals, not isolated causal claims or claims of revenue, margin, profit, or enterprise-value impact. The bounded contribution is that a more consistent media and governance system made application-stage performance easier to compare and manage while broader team, market, product, and institutional factors also influenced results.
-
-## Jared's role
-
-Led the performance media operating model across portfolio structure, measurement alignment, agency governance, pacing discipline, and executive decision support. The work required coordinating across institutions and partners while keeping optimization tied to application-stage and cost-per-enrollment signals.
-
-## Reusable lesson
-
-Portfolio performance cannot be governed through isolated account reviews. A shared architecture, measurement standard, and decision cadence are required before leaders can compare results, move budget confidently, or hold execution partners accountable.
+[Review the enrollment roadmap](ohdela-cro-roadmap.md) · [Compare the portfolio decisions](pansophic-growth-system.md)
