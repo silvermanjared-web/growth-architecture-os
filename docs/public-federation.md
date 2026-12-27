@@ -1,20 +1,8 @@
-# Public Portfolio Federation
+# How the public projects work together
 
-## Purpose
+Can another team use the result without installing every tool that helped produce it?
 
-The public repositories operate as a **federation of independently useful systems**.
-
-Growth Architecture OS is the canonical architecture and common-language layer. Supporting repositories remain autonomous in execution while publishing clear interfaces that allow their methods, evidence, and capabilities to reinforce one another.
-
-The objective is interoperability without unnecessary dependency.
-
-## Federation rule
-
-**Canonical architecture → autonomous members → explicit contracts → horizontal interoperability → no ornamental coupling.**
-
-A repository does not become more mature merely because it depends on another repository.
-
-Each member should work independently. Federation becomes useful when a stable output from one member is a meaningful input to another.
+Growth Architecture OS defines the shared architecture and [terminology](common-language.md). Each project owns its implementation and tests. A team can use one project on its own or pass a documented result to another.
 
 ```mermaid
 flowchart TD
@@ -22,7 +10,7 @@ flowchart TD
     G --> I[Marketing Intelligence Agent<br/>intelligence]
     G --> O[Marketing Ops Toolkit<br/>execution]
     G --> P[Marketing Ops Playbooks<br/>method]
-    G --> C[AI Context & Design System<br/>context + implementation]
+    G --> C[Brand Context System<br/>context + implementation]
     G --> R[Private-to-Public Release Gate<br/>publication boundary]
 
     I <--> O
@@ -36,85 +24,64 @@ flowchart TD
     R -. publication boundary .-> C
 ```
 
-The arrows describe compatible operating relationships, not mandatory runtime dependencies.
+The arrows show optional connections. Each project can run independently.
 
 ## Member contract
 
-Every federated member declares:
+Each project records six details in its `FEDERATION.md` file.
 
-- **Role** — the distinct problem it owns.
-- **Provides** — stable concepts, artifacts, methods, or capabilities other members may use.
-- **Consumes** — compatible inputs it can accept when useful.
-- **Authority** — what the member owns and what it does not.
-- **Independence** — the minimum path that works without another repository.
-- **Canonical parent** — Growth Architecture OS for shared architecture and terminology.
-
-Member declarations live in `FEDERATION.md`.
+| Field | Question |
+| --- | --- |
+| Role | Which problem does this project solve? |
+| Provides | What output, method, or capability can another team use? |
+| Consumes | Which inputs can it accept? |
+| Authority | What can it read or change? |
+| Independence | How can someone use it on its own? |
+| Canonical parent | Which standards does it share with [Growth Architecture OS](../FEDERATION.md)? |
 
 ## Members
 
 | Member | Role | Provides |
 |---|---|---|
-| Growth Architecture OS | Canonical architecture | common language, growth operating philosophy, AI OS reference, decision architecture |
-| Marketing Intelligence Agent | Intelligence | source-aware synthesis, signals, routing, receipts |
-| Marketing Ops Toolkit | Execution | deterministic checks, bounded mutations, operational receipts |
-| Marketing Ops Playbooks | Method | diagnostic methods, full-cycle learning loop, reusable frameworks |
-| AI Context & Design System | Context + implementation | structured context, extraction, tokens, component contracts |
-| Private-to-Public Release Gate | Publication boundary | privacy scan, export decisions, drift evidence |
+| Growth Architecture OS | Canonical architecture | shared terms, growth principles, the AI Operating System Reference, and decision rules |
+| Marketing Intelligence Agent | Intelligence | briefs tied to sources, signals, routing, and receipts |
+| Marketing Ops Toolkit | Execution | repeatable checks, limited writes, and receipts |
+| Marketing Ops Playbooks | Method | diagnostics, the Full-Cycle Growth Loop, and reusable methods |
+| Brand Context System | Context + implementation | structured sources, extraction, design tokens, and component contracts |
+| Private-to-Public Release Gate | Publication boundary | privacy scans, export decisions, and evidence of changes |
 
-## Horizontal examples
+## How a handoff works
 
-### Method → intelligence → execution
+### From a playbook to a check
 
-A playbook can define the diagnostic method. Marketing Intelligence Agent can synthesize signals against that method. Marketing Ops Toolkit can execute an admitted deterministic operation.
+A playbook defines how to check lead quality. Marketing Intelligence Agent can compare the evidence with that method. Marketing Ops Toolkit can run a specific check within its approved scope.
 
-No runtime dependency is required for any of the three to remain useful independently.
+### From a design file to a brief
 
-### Context → intelligence
+Brand Context System can supply reviewed design values and their sources. Marketing Intelligence Agent can use that information when preparing a brief. [See how to handle a missing font](../scenarios/context-to-execution.md).
 
-Structured context can improve synthesis quality. The Intelligence Agent may consume compatible context artifacts without making the Context & Design System a required dependency.
+### From a receipt to the next plan
 
-### Execution → intelligence → learning
+A Toolkit receipt can tell the Intelligence Agent which check ran and what it found. The team can use the Full-Cycle Growth Loop to carry that finding into the next brief.
 
-A Toolkit receipt can become evidence for an intelligence workflow. The resulting diagnosis can feed the Full-Cycle Growth Loop and improve the next brief or plan.
+### From a private source to a public file
 
-### Private → public
+When a public file comes from private work, the release gate checks what the team approved for export. The public project runs independently after release.
 
-The Release Gate governs a publication boundary when a public artifact is derived from private canonical work. It does not sit in the runtime path of ordinary public-repo execution.
+## When to add a project
 
-## Admission standard
+A new member needs a distinct job, a useful standalone workflow, and a stable output, method, or capability. Describe its authority and show which gap it fills in the existing projects.
 
-A new member belongs in the federation only if it:
+## How to connect projects
 
-1. owns a distinct operating role;
-2. is independently useful;
-3. exposes a stable artifact, method, or capability;
-4. can describe its authority boundary;
-5. materially improves the portfolio system;
-6. does not duplicate an existing member merely to create another layer.
+Start with the simplest option that supports the work.
 
-## Interoperability standard
+1. Link to the source and use shared terms.
+2. Document the inputs and outputs both projects expect.
+3. Add a machine-readable schema if software needs to check the exchange.
+4. Add a small client adapter when the formats differ.
+5. Use a shared protocol such as the Model Context Protocol (MCP) when the client needs to run an operation.
 
-Prefer, in order:
+## Who owns changes?
 
-1. links and common language;
-2. documented artifact contracts;
-3. machine-readable schemas;
-4. thin client adapters;
-5. protocol interoperability such as MCP when actual execution benefits.
-
-Do not jump to runtime integration when a document or artifact contract solves the problem.
-
-## Governance
-
-Growth Architecture OS owns shared architecture and terminology. It does not centrally control the implementation details of every member.
-
-Members own their local execution and tests.
-
-Cross-member changes should preserve backward-readable contracts where practical, but the public federation is not a distributed production platform and does not require release coordination for ordinary independent improvements.
-
-## Standard
-
-Federation should make the portfolio **more legible and more capable without making any member harder to use**.
-
-If horizontal integration adds more coupling than operating value, do not add it.
+Growth Architecture OS maintains the shared architecture and vocabulary. Each member can release ordinary improvements independently. When an interface changes, keep earlier files readable where practical and test the handoff with the team that uses them.

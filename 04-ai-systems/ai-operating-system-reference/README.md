@@ -1,49 +1,42 @@
 # AI Operating System Reference
 
-**A public-safe reference architecture for turning AI from a chat interface into an operating layer.**
+The tool says it saved a report. Which file did it write?
 
-This package distills patterns developed through larger private operating-system work into a small, inspectable reference. It does not expose private systems, personal data, private integrations, credentials, or environment-specific infrastructure. It shows the reusable architecture: context, capabilities, bounded execution, receipts, state, health, and human authority.
+This small public example shows how a client discovers an operation, checks its authority, and verifies the result. It uses a local sandbox. Private integrations, credentials, and personal data stay outside the example.
 
-## Five-minute proof
+## Run the checks
 
-Run:
+From the repository root, run the smoke, unit, and security tests.
 
 ```bash
 cd 04-ai-systems/ai-operating-system-reference
 npm test
 ```
 
-The proof path executes smoke, unit, and security tests against the reference runtime.
+## What to inspect
 
-Then inspect:
+| File | What to look for |
+| --- | --- |
+| [Reference runtime](tools/reference_runtime.py) | The operations that `discover()` returns and how `execute()` handles each request |
+| [Capability contract](templates/capability-contract.json) | The target, inputs, confirmation requirement, and return values for `artifact.write` |
+| [Receipt schema](templates/receipt.schema.json) | The fields a client can check after a run |
+| [Bounded execution](docs/bounded-execution.md) | How a write stays within its approved target |
+| [Interoperability](references/interoperability.md) | How ChatGPT, Claude, command-line tools, or clients using the Model Context Protocol (MCP) can use the same contract |
 
-1. `tools/reference_runtime.py` — capability discovery and bounded execution.
-2. `templates/capability-contract.json` — a portable capability contract.
-3. `templates/receipt.schema.json` — the evidence contract returned after execution.
-4. `docs/bounded-execution.md` — why mutation is explicit and narrow.
-5. `references/interoperability.md` — how clients such as ChatGPT, Claude, CLI tools, or MCP-compatible surfaces can consume the same contract.
+## What can the runtime change?
 
-## Selected evidence
+The registry declares two capabilities. The runtime creates the sandbox root if it is missing.
 
-| Question | Evidence |
-|---|---|
-| Can the system expose what it can actually do? | `discover()` returns an explicit capability registry. |
-| Can it separate observation from mutation? | Capabilities declare `effect=read` or `effect=write`. |
-| Can mutation remain bounded? | Write capabilities require explicit authority and constrained arguments. |
-| Can execution be audited? | Every execution returns a structured receipt. |
-| Can multiple AI clients share one operating contract? | The client boundary is described independently from any single model vendor. |
-| Can the reference fail safely? | Unknown capabilities, missing confirmation, and unsafe paths are refused. |
+| Request | Effect | Evidence |
+| --- | --- | --- |
+| `system.inspect` | `read` | An `observed` receipt lists the root and its entries. |
+| `artifact.write` | `write` | After confirmation, an `executed` receipt gives the relative path and byte count. |
 
-## What I built
+An unknown operation or a missing confirmation returns a `refused` receipt with a reason. A target outside the sandbox raises `ValueError` before the file write.
 
-The reference models an AI operating layer as six cooperating concerns:
+## How the work moves through the system
 
-- **Context** — what the system knows and which source is authoritative.
-- **Capabilities** — what the system can actually do.
-- **Routing** — how intent maps to a permitted capability.
-- **Authority** — whether a capability may observe, propose, or mutate.
-- **Execution** — the bounded work itself.
-- **Evidence** — receipts, health, and state that make outcomes inspectable.
+The diagram describes the wider design. A client can preview a proposal before asking the runtime to act. The runtime itself declares only `read` and `write` effects.
 
 ```mermaid
 flowchart LR
@@ -61,67 +54,31 @@ flowchart LR
     S --> U
 ```
 
-## Core point of view
+## Observe → Propose → Mutate
 
-AI systems become useful when they can do ordinary work reliably without becoming opaque or over-governed.
-
-The design standard is:
-
-- simplify first;
-- make the basic path work end to end;
-- expose real capabilities instead of implied abilities;
-- let admitted owners execute ordinary work without repeated permission loops;
-- constrain mutation at the capability boundary;
-- return evidence after execution;
-- build health and cleanup into normal operation;
-- add only the minimum governance needed for safe autonomy.
-
-## Signature frameworks
-
-### Observe → Propose → Mutate
-
-1. **Observe**: read state without changing it.
-2. **Propose**: calculate or preview the bounded change.
-3. **Mutate**: execute only within the declared target and authority.
+1. **Observe.** Identify the authoritative source and inspect the current state.
+2. **Propose.** Show the target, the inputs, and the expected change.
+3. **Mutate.** Route the work to the permitted operation and check its authority before it writes.
 
 ### Capability contract
 
-Every capability should answer:
-
-- What does it do?
-- What inputs are accepted?
-- Does it mutate state?
-- What authority is required?
-- What can it touch?
-- What does success return?
-- What does refusal look like?
+Name the operation, the inputs it accepts, the targets it can touch, and the approval it requires. Show what the caller receives after success or refusal.
 
 ### Receipt contract
 
-Execution is not complete until the system can report:
-
-- capability invoked;
-- arguments accepted;
-- effect class;
-- status;
-- what changed or was observed;
-- evidence;
-- timestamp or run identity;
-- refusal reason when applicable.
+A receipt includes `run_id`, `capability`, `effect`, `status`, and `evidence`. The optional `reason` explains a refusal. For a file write, use the returned path to check the saved contents against the request. The byte count alone cannot tell you what the report says.
 
 ### Bounded convergence
 
-After a build completes, take cheap deterministic cleanup wins, classify the remainder, then stop. Cleanup is not permission to create a new remediation program.
+Check the result, run any approved routine cleanup, and record remaining issues. A separate change needs its own scope and authority.
 
-## Ecosystem map
+## Where the pattern appears
 
-This reference is the architecture layer behind the public execution repos:
-
-- `marketing-intelligence-agent` applies the model to source-aware growth intelligence and agent routing.
-- `marketing-ops-toolkit` applies it to deterministic operational checks and bounded mutation.
-- `brand-context-system` applies it to context packaging and AI-assisted design handoff.
-- `private-to-public-release-gate` applies it to privacy-safe publication from private canonical systems.
-- `growth-architecture-os` connects these technical patterns back to growth leadership and operating leverage.
+- `marketing-intelligence-agent` connects findings to sources and routes tasks to agents.
+- `marketing-ops-toolkit` runs repeatable checks and limits the changes each operation can make.
+- [Brand Context System](https://github.com/silvermanjared-web/brand-context-system) (`brand-context-system`) packages approved sources and design tokens for implementation.
+- `private-to-public-release-gate` checks which files a team can publish from private work.
+- `growth-architecture-os` connects the technical evidence to marketing decisions.
 
 ## How to read this package
 
@@ -129,16 +86,16 @@ If you are evaluating leadership judgment, read this README and `docs/bounded-ex
 
 If you are evaluating technical depth, inspect `tools/reference_runtime.py`, the templates, and tests.
 
-If you are evaluating AI interoperability, read `references/interoperability.md`, `CHATGPT.md`, and `CLAUDE.md`.
+If you are evaluating client interoperability, read `references/interoperability.md`, `CHATGPT.md`, and `CLAUDE.md`.
 
 If you are evaluating safety and ownership, read `GOVERNANCE.md`, `SECURITY.md`, and `USAGE.md`.
 
 ## Further reading
 
-- [AI Operating Model](../ai-operating-model.md)
-- [Agent Workflows](../agent-workflows.md)
-- [Governance and Risk](../governance-and-risk.md)
-- [Ecosystem Map](../../docs/ecosystem-map.md)
+- [AI operating model](../ai-operating-model.md)
+- [Agent workflows](../agent-workflows.md)
+- [Governance and risk](../governance-and-risk.md)
+- [Project map](../../docs/ecosystem-map.md)
 
 ## IP and usage
 

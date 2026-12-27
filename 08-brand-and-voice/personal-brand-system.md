@@ -28,6 +28,8 @@ Use texture in the clothing, light from one side, and the camera at eye level. S
 
 Use Jared Silverman for a personal story. Close with the full Jared Media Group mark on white. Keep its colors, proportions, and lettering intact. Leave a capital J of space around it. Start at 180 pixels wide on screen or 1.5 inches in print. Give it more room if the small words disappear.
 
+The hand-drawn Jared S. signs a finished piece. Place it clear of the last line in Oxblood on paper or Amber on Espresso. For the signed Jared Media Group logo, leave the lettering intact and put the mark below it on white. Start at 210 pixels wide. Use the original logo alone in tighter spaces.
+
 ## On screen
 
 - **GitHub.** A cover can pose a question. Keep the question’s meaning accessible in the alt text and the answer in selectable Markdown. GitHub controls the reader’s theme.

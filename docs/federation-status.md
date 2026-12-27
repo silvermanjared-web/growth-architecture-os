@@ -1,44 +1,31 @@
-# Federation Status
+# How to verify each project
 
-**Status: healthy by design.**
-
-The public federation is intentionally small, independently runnable, and horizontally interoperable through explicit contracts.
+Each project has a specific job and a way to test it independently. The table lists the checks to run. For a current result, inspect the test output for the revision you plan to use.
 
 | Member | Role | Independence | Validation | Federation contract |
 |---|---|---|---|---|
-| Growth Architecture OS | Canonical architecture | Yes | Repository + AI OS validation | Yes |
-| Marketing Intelligence Agent | Intelligence | Yes | Smoke + unit + security + CI | Yes |
-| Marketing Ops Toolkit | Execution | Yes | Smoke + unit + security + CI | Yes |
-| Marketing Ops Playbooks | Method | Yes | Repository validation + CI | Yes |
-| AI Context & Design System | Context + implementation | Yes | Smoke + unit + security + context + manifest | Yes |
-| Private-to-Public Release Gate | Publication boundary | Yes | Go tests + security + CodeQL | Yes |
+| Growth Architecture OS | Canonical architecture | Yes | Repository and AI Operating System Reference checks | Yes |
+| Marketing Intelligence Agent | Intelligence | Yes | Smoke, unit, security, and continuous integration checks | Yes |
+| Marketing Ops Toolkit | Execution | Yes | Smoke, unit, security, and continuous integration checks | Yes |
+| Marketing Ops Playbooks | Method | Yes | Repository and continuous integration checks | Yes |
+| Brand Context System | Design handoff | Yes | Smoke, unit, security, context, and manifest checks | Yes |
+| Private-to-Public Release Gate | Publication boundary | Yes | Go tests, security checks, and CodeQL | Yes |
 
-## Health principles
+## What counts as a working project?
 
-A member is healthy when:
+Run the primary workflow on its own. Check that the [member contract](public-federation.md#member-contract) describes a distinct job and the limits of its authority. Inspect the result, confirm that the checks pass, and verify the project still works when optional connections are unavailable.
 
-1. its primary path works independently;
-2. its public role is distinct;
-3. its authority boundary is explicit;
-4. its evidence is inspectable;
-5. its validation path is green;
-6. federation does not introduce a required runtime dependency.
-
-## Improvement bench
-
-The federation deliberately tracks a short bench of improvements rather than an endless backlog.
+## When to make a change
 
 | Candidate | Classification | Current decision |
 |---|---|---|
-| More runtime coupling | Architecture | Defer until a real use case requires it |
-| More repositories | Portfolio | Refuse unless a distinct operating role emerges |
+| A new runtime dependency | Architecture | Defer until a real use case requires it |
+| More repositories | Portfolio | Add only for a distinct job |
 | Shared protocol adapters | Interoperability | Add only where actual execution benefits |
-| More synthetic scenarios | Proof | Add only when they demonstrate a materially different decision pattern |
+| More fictional examples | Proof | Add when they show a different decision |
 | Visual polish | Evaluation | Maintain when it improves comprehension |
 | Automated status generation | Maintenance | Useful if manual status becomes stale or costly |
 
-## Stop rule
+## When to stop
 
-After deterministic cleanup and evidence repair, stop.
-
-A healthy federation does not need continuous architectural motion to prove that it is alive.
+Fix repeatable errors, rerun the relevant check, and keep the evidence with the result. Stop when the team can verify the work and use it independently.
